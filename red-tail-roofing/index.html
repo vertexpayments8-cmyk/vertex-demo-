@@ -38,9 +38,37 @@ form{display:grid;gap:12px}
 label{font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(--mut)}
 input,textarea,select{font:inherit;background:#222;color:var(--bone);border:1px solid #4a4a4a;padding:13px;width:100%}
 button{font-family:'Oswald',sans-serif;letter-spacing:1px;text-transform:uppercase;font-size:17px;background:var(--rust);color:#fff;border:0;padding:15px;cursor:pointer}
-.tag{font-family:'Source Sans 3',sans-serif;font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:#161616;background:#f5d76e;padding:1px 6px;margin-left:6px;vertical-align:middle;font-weight:600}
+.tag{font-family:'Source Sans 3',sans-serif;font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:#161616;background:#f5d76e;padding:1px 6px;margin-left:6px;vertical-align:middle;font-weight:600}
 footer{border-top:1px solid #333;padding:26px 6vw;font-size:14px;color:var(--mut);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 @media(max-width:820px){.split,.storm,.contact{grid-template-columns:1fr}.btn.ghost{margin:10px 0 0}}
+
+/* motion layer */
+@keyframes mo-wrise{from{opacity:0;transform:translateY(.5em);filter:blur(8px)}}
+@keyframes mo-rise{from{opacity:0;transform:translateY(18px);filter:blur(6px)}}
+@keyframes mo-fade{from{opacity:0}}
+@keyframes mo-draw{to{stroke-dashoffset:0}}
+html.mo h1 mo-w{display:inline-block;animation:mo-wrise .8s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--i)*55ms + 120ms)}
+html.mo .mo-hx{animation:mo-rise .8s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--i)*90ms + 450ms)}
+html.mo .mo-rv{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--i,0)*80ms)}
+html.mo .mo-rv.mo-in{opacity:1;transform:none}
+svg.mo-paused *{animation-play-state:paused!important}
+a,button{transition:transform .15s cubic-bezier(.16,1,.3,1),filter .2s,background-color .2s,box-shadow .2s}
+a:active,button:active{transform:scale(.97)}
+button:hover,a[href^="tel:"]:hover{filter:brightness(1.08)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){
+  html.mo h1 mo-w,html.mo .mo-hx{animation-name:mo-fade;animation-duration:.4s;transform:none;filter:none}
+  html.mo .mo-rv{transform:none}
+  .mo-loop,.mo-loop *{animation:none!important}
+  svg *:not(.mo-loop){animation-duration:.01ms!important;animation-delay:0s!important}
+}
+
+@keyframes rt-enter{from{transform:translate(260px,-120px) scale(.7);opacity:0}}
+@keyframes rt-glide{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(-70px,14px) rotate(-4deg)}100%{transform:translate(0,0) rotate(0)}}
+@keyframes rt-pulse{50%{opacity:.34}}
+html.mo .rt-in{transform-box:fill-box;animation:rt-enter 1.6s cubic-bezier(.16,1,.3,1) .2s both}
+.rt-hawk{transform-box:fill-box;transform-origin:center;animation:rt-glide 9s ease-in-out 1.8s infinite}
+.rt-glow{animation:rt-pulse 6s ease-in-out infinite}
 </style>
 </head>
 <body>
@@ -49,11 +77,11 @@ footer{border-top:1px solid #333;padding:26px 6vw;font-size:14px;color:var(--mut
   <svg viewBox="0 0 1440 800" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
     <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1d1a"/><stop offset="1" stop-color="#161616"/></linearGradient></defs>
     <rect width="1440" height="800" fill="url(#sky)"/>
-    <circle cx="1120" cy="250" r="150" fill="#c23b22" opacity=".22"/>
+    <circle class="rt-glow mo-loop" cx="1120" cy="250" r="150" fill="#c23b22" opacity=".22"/>
     <g fill="#0d0d0d"><polygon points="600,800 900,520 1200,800"/><polygon points="980,800 1210,600 1440,800"/><rect x="1060" y="560" width="40" height="80"/></g>
     <g stroke="#2d2d2d" stroke-width="3"><line x1="700" y1="720" x2="1100" y2="720"/><line x1="760" y1="660" x2="1040" y2="660"/><line x1="820" y1="600" x2="980" y2="600"/></g>
-    <path d="M980 210 C1040 170 1090 180 1130 215 C1160 190 1210 175 1290 200 C1220 212 1170 235 1140 262 L1150 300 L1125 270 L1118 305 L1108 268 C1070 240 1030 225 980 210 Z" fill="#c23b22"/>
-    <path d="M1108 268 L1100 330 L1120 300 L1135 335 L1128 268 Z" fill="#8a2a18"/>
+    <g class="rt-in"><g class="rt-hawk mo-loop"><path d="M980 210 C1040 170 1090 180 1130 215 C1160 190 1210 175 1290 200 C1220 212 1170 235 1140 262 L1150 300 L1125 270 L1118 305 L1108 268 C1070 240 1030 225 980 210 Z" fill="#c23b22"/>
+    <path d="M1108 268 L1100 330 L1120 300 L1135 335 L1128 268 Z" fill="#8a2a18"/></g></g>
   </svg>
   <div class="top"><div class="brand">Red<b>-</b>Tail Roofing</div><a class="ph" href="tel:+18163948895">(816) 394-8895</a></div>
   <div class="copy">
@@ -90,6 +118,38 @@ footer{border-top:1px solid #333;padding:26px 6vw;font-size:14px;color:var(--mut
 <script>
 document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();var g=function(i){return document.getElementById(i).value.trim()};
 location.href='mailto:shinokmeyer@gmail.com?subject='+encodeURIComponent(g('t')+' roofing estimate - '+g('n'))+'&body='+encodeURIComponent('Name: '+g('n')+'\nPhone: '+g('p')+'\nJob: '+g('t')+'\n\n'+g('m'));});
+</script>
+
+<script>
+(function(){
+  var d=document,de=d.documentElement;
+  if(!('IntersectionObserver' in window))return;
+  de.classList.add('mo');
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var h1=d.querySelector('h1');
+  if(h1){
+    var i=0,walk=function(n){[].slice.call(n.childNodes).forEach(function(c){
+      if(c.nodeType===3){var parts=c.textContent.split(/(\s+)/),f=d.createDocumentFragment();
+        parts.forEach(function(p){if(!p)return;if(/^\s+$/.test(p)){f.appendChild(d.createTextNode(p));return;}
+          var s=d.createElement('mo-w');s.style.setProperty('--i',i++);s.textContent=p;f.appendChild(s);});
+        c.parentNode.replaceChild(f,c);}
+      else if(c.nodeType===1)walk(c);});};
+    walk(h1);
+    var sib=[].slice.call(h1.parentElement.children),k=0;
+    sib.forEach(function(el){if(el!==h1&&el.tagName!=='svg'&&el.getBoundingClientRect().top<innerHeight&&k<5){el.classList.add('mo-hx');el.style.setProperty('--i',k++);}});
+  }
+  var sel='main h2,main article,main form,main details,main dl,main .tile,main .season,main .card,main .cal,main .chips,main .list>div,main .rows>div,main .steps li,main .three>div,main .split>div,main .facts,main .storm>div,main .callbox';
+  var els=[].slice.call(d.querySelectorAll(sel)).filter(function(el){return !el.closest('.mo-hx')&&!el.closest('h1')&&el.getBoundingClientRect().top>innerHeight*0.85;});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('mo-in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(el){var p=el.parentElement,idx=[].indexOf.call(p.children,el);el.style.setProperty('--i',Math.min(idx,4));el.classList.add('mo-rv');io.observe(el);});
+  setTimeout(function(){els.forEach(function(el){el.classList.add('mo-in');});},6000);
+  var vo=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('mo-paused',!e.isIntersecting);});});
+  [].forEach.call(d.querySelectorAll('svg'),function(s){vo.observe(s);});
+  d.addEventListener('visibilitychange',function(){[].forEach.call(d.querySelectorAll('svg'),function(s){if(d.hidden)s.classList.add('mo-paused');});});
+  [].forEach.call(d.querySelectorAll('form'),function(f){f.addEventListener('submit',function(){var b=f.querySelector('button[type=submit]');if(!b||!f.checkValidity())return;var t=b.textContent;b.textContent='Opening your email…';setTimeout(function(){b.textContent=t;},2600);});});
+  var cnt=d.querySelector('[data-count]');
+  if(cnt){var to=+cnt.getAttribute('data-count'),from=+cnt.getAttribute('data-from');if(!reduce){var t0=null,dur=1500;cnt.textContent=from+'°';setTimeout(function(){requestAnimationFrame(function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/dur,1),e=1-Math.pow(1-p,3);cnt.textContent=Math.round(from+(to-from)*e)+'°';if(p<1)requestAnimationFrame(step);});},500);}}
+})();
 </script>
 </body>
 </html>

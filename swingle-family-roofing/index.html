@@ -23,7 +23,7 @@ nav a{text-decoration:none}
 .cta a{padding:14px 26px;border-radius:40px;text-decoration:none;font-weight:700}
 .p1{background:var(--barn);color:#fff}.p2{border:2px solid var(--green);color:var(--green)}
 .scene{display:block;width:100%;height:auto;margin-top:40px}
-.tag{font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;background:#fff;color:#7a4a00;border:1px dashed #b58a2e;border-radius:20px;padding:1px 8px;white-space:nowrap}
+.tag{font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;background:#fff;color:#7a4a00;border:1px dashed #b58a2e;border-radius:20px;padding:1px 8px;white-space:nowrap}
 .family{background:var(--green);color:#f6f1e4;padding:70px 6vw;display:grid;grid-template-columns:1fr 1.3fr;gap:50px}
 .family h2,.how h2,.contact h2{font-family:'Fraunces',serif;font-size:clamp(28px,3.6vw,46px);line-height:1.1}
 .how{padding:70px 6vw;max-width:1100px;margin:0 auto}
@@ -37,6 +37,42 @@ label{font-weight:700;font-size:14px}
 button{font:inherit;font-weight:700;background:var(--green);color:#fff;border:0;border-radius:40px;padding:14px;cursor:pointer}
 footer{text-align:center;padding:26px;font-size:14px}
 @media(max-width:820px){.family,.contact{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
+
+/* motion layer */
+@keyframes mo-wrise{from{opacity:0;transform:translateY(.5em);filter:blur(8px)}}
+@keyframes mo-rise{from{opacity:0;transform:translateY(18px);filter:blur(6px)}}
+@keyframes mo-fade{from{opacity:0}}
+@keyframes mo-draw{to{stroke-dashoffset:0}}
+html.mo h1 mo-w{display:inline-block;animation:mo-wrise .8s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--i)*55ms + 120ms)}
+html.mo .mo-hx{animation:mo-rise .8s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--i)*90ms + 450ms)}
+html.mo .mo-rv{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--i,0)*80ms)}
+html.mo .mo-rv.mo-in{opacity:1;transform:none}
+svg.mo-paused *{animation-play-state:paused!important}
+a,button{transition:transform .15s cubic-bezier(.16,1,.3,1),filter .2s,background-color .2s,box-shadow .2s}
+a:active,button:active{transform:scale(.97)}
+button:hover,a[href^="tel:"]:hover{filter:brightness(1.08)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){
+  html.mo h1 mo-w,html.mo .mo-hx{animation-name:mo-fade;animation-duration:.4s;transform:none;filter:none}
+  html.mo .mo-rv{transform:none}
+  .mo-loop,.mo-loop *{animation:none!important}
+  svg *:not(.mo-loop){animation-duration:.01ms!important;animation-delay:0s!important}
+}
+
+@keyframes sw-up{from{transform:translateY(26px);opacity:0}}
+@keyframes sw-down{from{transform:translateY(-30px);opacity:0}}
+@keyframes sw-grow{from{transform:scaleY(0)}}
+@keyframes sw-pop{from{transform:scale(0)}}
+html.mo .sw-hs rect,html.mo .sw-dr rect{transform-box:fill-box;animation:sw-up .7s cubic-bezier(.16,1,.3,1) both}
+html.mo .sw-rf polygon{transform-box:fill-box;animation:sw-down .7s cubic-bezier(.16,1,.3,1) both}
+html.mo .sw-hs rect:nth-child(1),html.mo .sw-dr rect:nth-child(2){animation-delay:.3s}
+html.mo .sw-hs rect:nth-child(2),html.mo .sw-dr rect:nth-child(1){animation-delay:.45s}
+html.mo .sw-hs rect:nth-child(3),html.mo .sw-dr rect:nth-child(3){animation-delay:.6s}
+html.mo .sw-hs rect:nth-child(4),html.mo .sw-dr rect:nth-child(4){animation-delay:.75s}
+html.mo .sw-rf polygon:nth-child(1){animation-delay:.7s}html.mo .sw-rf polygon:nth-child(2){animation-delay:.85s}html.mo .sw-rf polygon:nth-child(3){animation-delay:1s}html.mo .sw-rf polygon:nth-child(4){animation-delay:1.15s}
+html.mo .sw-red{transform-box:fill-box;transform-origin:center bottom;animation:sw-grow .9s cubic-bezier(.16,1,.3,1) 1.6s both}
+html.mo .sw-tr circle{transform-box:fill-box;transform-origin:center bottom;animation:sw-pop .6s cubic-bezier(.16,1,.3,1) both}
+html.mo .sw-tr circle:nth-child(1){animation-delay:1.2s}html.mo .sw-tr circle:nth-child(2){animation-delay:1.3s}html.mo .sw-tr circle:nth-child(3){animation-delay:1.4s}html.mo .sw-tr circle:nth-child(4){animation-delay:1.5s}
 </style>
 </head>
 <body>
@@ -48,15 +84,15 @@ footer{text-align:center;padding:26px;font-size:14px}
   <h1>A family name on every roof we finish.</h1>
   <p>Swingle Family Roofing LLC is a registered roofing contractor in Grain Valley. Call the family directly for an estimate.</p>
   <div class="cta"><a class="p1" href="tel:+18164055716">Call (816) 405-5716</a><a class="p2" href="#contact">Request an estimate</a></div>
-  <svg class="scene" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax meet" role="img" aria-label="A row of family houses with new roofs">
+  <svg class="scene mo-once" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax meet" role="img" aria-label="A row of family houses with new roofs">
     <rect y="190" width="1200" height="30" fill="#c9b994"/>
-    <g fill="#fffaf0" stroke="#2f4a3a" stroke-width="3">
+    <g class="sw-hs" fill="#fffaf0" stroke="#2f4a3a" stroke-width="3">
       <rect x="80" y="120" width="160" height="70"/><rect x="330" y="100" width="200" height="90"/><rect x="640" y="125" width="150" height="65"/><rect x="890" y="105" width="190" height="85"/>
     </g>
-    <g fill="#2f4a3a"><polygon points="65,125 160,60 255,125"/><polygon points="315,105 430,30 545,105"/><polygon points="625,130 715,70 805,130"/><polygon points="875,110 985,40 1095,110"/></g>
-    <polygon points="315,105 430,30 545,105" fill="#8e2f25"/>
-    <g fill="#2f4a3a"><rect x="410" y="140" width="40" height="50"/><rect x="140" y="150" width="34" height="40"/><rect x="700" y="150" width="30" height="40"/><rect x="965" y="140" width="38" height="50"/></g>
-    <g fill="#5f7a4f"><circle cx="580" cy="160" r="26"/><circle cx="285" cy="168" r="18"/><circle cx="840" cy="165" r="22"/><circle cx="1140" cy="160" r="26"/></g>
+    <g class="sw-rf" fill="#2f4a3a"><polygon points="65,125 160,60 255,125"/><polygon points="315,105 430,30 545,105"/><polygon points="625,130 715,70 805,130"/><polygon points="875,110 985,40 1095,110"/></g>
+    <polygon class="sw-red" points="315,105 430,30 545,105" fill="#8e2f25"/>
+    <g class="sw-dr" fill="#2f4a3a"><rect x="410" y="140" width="40" height="50"/><rect x="140" y="150" width="34" height="40"/><rect x="700" y="150" width="30" height="40"/><rect x="965" y="140" width="38" height="50"/></g>
+    <g class="sw-tr" fill="#5f7a4f"><circle cx="580" cy="160" r="26"/><circle cx="285" cy="168" r="18"/><circle cx="840" cy="165" r="22"/><circle cx="1140" cy="160" r="26"/></g>
   </svg>
 </div>
 <section class="family" id="family">
@@ -92,6 +128,38 @@ footer{text-align:center;padding:26px;font-size:14px}
 <script>
 document.getElementById('qf').onsubmit=function(e){e.preventDefault();var g=function(i){return document.getElementById(i).value.trim()};
 location.href='mailto:pkornis.78@gmail.com?subject='+encodeURIComponent('Roof estimate request - '+g('n'))+'&body='+encodeURIComponent('Name: '+g('n')+'\nPhone: '+g('p')+'\n\n'+g('m'));};
+</script>
+
+<script>
+(function(){
+  var d=document,de=d.documentElement;
+  if(!('IntersectionObserver' in window))return;
+  de.classList.add('mo');
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var h1=d.querySelector('h1');
+  if(h1){
+    var i=0,walk=function(n){[].slice.call(n.childNodes).forEach(function(c){
+      if(c.nodeType===3){var parts=c.textContent.split(/(\s+)/),f=d.createDocumentFragment();
+        parts.forEach(function(p){if(!p)return;if(/^\s+$/.test(p)){f.appendChild(d.createTextNode(p));return;}
+          var s=d.createElement('mo-w');s.style.setProperty('--i',i++);s.textContent=p;f.appendChild(s);});
+        c.parentNode.replaceChild(f,c);}
+      else if(c.nodeType===1)walk(c);});};
+    walk(h1);
+    var sib=[].slice.call(h1.parentElement.children),k=0;
+    sib.forEach(function(el){if(el!==h1&&el.tagName!=='svg'&&el.getBoundingClientRect().top<innerHeight&&k<5){el.classList.add('mo-hx');el.style.setProperty('--i',k++);}});
+  }
+  var sel='main h2,main article,main form,main details,main dl,main .tile,main .season,main .card,main .cal,main .chips,main .list>div,main .rows>div,main .steps li,main .three>div,main .split>div,main .facts,main .storm>div,main .callbox';
+  var els=[].slice.call(d.querySelectorAll(sel)).filter(function(el){return !el.closest('.mo-hx')&&!el.closest('h1')&&el.getBoundingClientRect().top>innerHeight*0.85;});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('mo-in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(el){var p=el.parentElement,idx=[].indexOf.call(p.children,el);el.style.setProperty('--i',Math.min(idx,4));el.classList.add('mo-rv');io.observe(el);});
+  setTimeout(function(){els.forEach(function(el){el.classList.add('mo-in');});},6000);
+  var vo=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('mo-paused',!e.isIntersecting);});});
+  [].forEach.call(d.querySelectorAll('svg'),function(s){vo.observe(s);});
+  d.addEventListener('visibilitychange',function(){[].forEach.call(d.querySelectorAll('svg'),function(s){if(d.hidden)s.classList.add('mo-paused');});});
+  [].forEach.call(d.querySelectorAll('form'),function(f){f.addEventListener('submit',function(){var b=f.querySelector('button[type=submit]');if(!b||!f.checkValidity())return;var t=b.textContent;b.textContent='Opening your email…';setTimeout(function(){b.textContent=t;},2600);});});
+  var cnt=d.querySelector('[data-count]');
+  if(cnt){var to=+cnt.getAttribute('data-count'),from=+cnt.getAttribute('data-from');if(!reduce){var t0=null,dur=1500;cnt.textContent=from+'°';setTimeout(function(){requestAnimationFrame(function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/dur,1),e=1-Math.pow(1-p,3);cnt.textContent=Math.round(from+(to-from)*e)+'°';if(p<1)requestAnimationFrame(step);});},500);}}
+})();
 </script>
 </body>
 </html>

@@ -30,7 +30,7 @@ h1 i{color:var(--coral)}
 .season.w .k{color:#b23a2e}.season.c .k{color:#1f6aa5}
 .season ul{list-style:none;margin-top:14px}
 .season li{padding:8px 0;border-top:1px solid #e3ece8;font-weight:400}
-.tag{font-size:10.5px;font-weight:500;letter-spacing:.5px;text-transform:uppercase;background:#fff2cc;color:#5e4500;border:1px solid #e6cc7a;padding:1px 7px;border-radius:999px;margin-left:6px;white-space:nowrap}
+.tag{font-size:12px;font-weight:500;letter-spacing:.5px;text-transform:uppercase;background:#fff2cc;color:#5e4500;border:1px solid #e6cc7a;padding:1px 7px;border-radius:999px;margin-left:6px;white-space:nowrap}
 .contact{max-width:760px;margin:60px auto 40px;padding:0 5vw;text-align:center}
 .contact h2{font-family:'Spectral',serif;font-weight:400;font-size:clamp(30px,3.6vw,44px)}
 form{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:left}
@@ -40,6 +40,33 @@ input,textarea,select{font:inherit;font-weight:400;width:100%;padding:13px 16px;
 button{font:inherit;font-weight:500;background:var(--coral);color:#fff;border:0;padding:15px;border-radius:999px;cursor:pointer;font-size:17px}
 footer{text-align:center;padding:30px 5vw;font-size:14px;color:var(--soft);font-weight:400}
 @media(max-width:760px){.seasons,form{grid-template-columns:1fr}form .f{grid-column:span 1}}
+
+/* motion layer */
+@keyframes mo-wrise{from{opacity:0;transform:translateY(.5em);filter:blur(8px)}}
+@keyframes mo-rise{from{opacity:0;transform:translateY(18px);filter:blur(6px)}}
+@keyframes mo-fade{from{opacity:0}}
+@keyframes mo-draw{to{stroke-dashoffset:0}}
+html.mo h1 mo-w{display:inline-block;animation:mo-wrise .8s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--i)*55ms + 120ms)}
+html.mo .mo-hx{animation:mo-rise .8s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--i)*90ms + 450ms)}
+html.mo .mo-rv{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--i,0)*80ms)}
+html.mo .mo-rv.mo-in{opacity:1;transform:none}
+svg.mo-paused *{animation-play-state:paused!important}
+a,button{transition:transform .15s cubic-bezier(.16,1,.3,1),filter .2s,background-color .2s,box-shadow .2s}
+a:active,button:active{transform:scale(.97)}
+button:hover,a[href^="tel:"]:hover{filter:brightness(1.08)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){
+  html.mo h1 mo-w,html.mo .mo-hx{animation-name:mo-fade;animation-duration:.4s;transform:none;filter:none}
+  html.mo .mo-rv{transform:none}
+  .mo-loop,.mo-loop *{animation:none!important}
+  svg *:not(.mo-loop){animation-duration:.01ms!important;animation-delay:0s!important}
+}
+
+@keyframes vt-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+html.mo .vt-wind path{stroke-dasharray:1400;stroke-dashoffset:1400;animation:mo-draw 2.2s cubic-bezier(.65,0,.35,1) forwards}
+html.mo .vt-wind path:nth-child(2){animation-delay:.35s}html.mo .vt-wind path:nth-child(3){animation-delay:.7s}
+.wind{animation:vt-float 6s ease-in-out 3s infinite}
+@media (prefers-reduced-motion:reduce){.wind{animation:none}}
 </style>
 </head>
 <body>
@@ -47,8 +74,8 @@ footer{text-align:center;padding:30px 5vw;font-size:14px;color:var(--soft);font-
 <header><div class="word">VENTO</div><div class="sub">Furnace &amp; AC Specialists</div></header>
 <main>
 <section class="hero">
-  <svg class="wind" viewBox="0 0 1100 140" role="img" aria-label="Flowing air lines, warm on one side and cool on the other">
-    <g fill="none" stroke-linecap="round" stroke-width="5">
+  <svg class="wind mo-once" viewBox="0 0 1100 140" role="img" aria-label="Flowing air lines, warm on one side and cool on the other">
+    <g class="vt-wind" fill="none" stroke-linecap="round" stroke-width="5">
       <path d="M40 40 C200 0 320 90 520 50 S800 20 900 60 q40 18 20 40 q-20 18 -40 0" stroke="#e4584a"/>
       <path d="M100 80 C260 50 380 120 580 86 S860 70 1000 96" stroke="#14284b" opacity=".75"/>
       <path d="M180 116 C330 96 470 136 640 118 S900 110 1060 124 q30 6 18 -14" stroke="#4aa3d8"/>
@@ -78,6 +105,38 @@ footer{text-align:center;padding:30px 5vw;font-size:14px;color:var(--soft);font-
 <script>
 document.getElementById('qf').addEventListener('submit',function(e){e.preventDefault();var g=function(i){return document.getElementById(i).value.trim()};
 location.href='mailto:ventofurnace@gmail.com?subject='+encodeURIComponent(g('s')+' service request - '+g('n'))+'&body='+encodeURIComponent('Name: '+g('n')+'\nPhone: '+g('p')+'\nSystem: '+g('s')+'\n\n'+g('m'));});
+</script>
+
+<script>
+(function(){
+  var d=document,de=d.documentElement;
+  if(!('IntersectionObserver' in window))return;
+  de.classList.add('mo');
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var h1=d.querySelector('h1');
+  if(h1){
+    var i=0,walk=function(n){[].slice.call(n.childNodes).forEach(function(c){
+      if(c.nodeType===3){var parts=c.textContent.split(/(\s+)/),f=d.createDocumentFragment();
+        parts.forEach(function(p){if(!p)return;if(/^\s+$/.test(p)){f.appendChild(d.createTextNode(p));return;}
+          var s=d.createElement('mo-w');s.style.setProperty('--i',i++);s.textContent=p;f.appendChild(s);});
+        c.parentNode.replaceChild(f,c);}
+      else if(c.nodeType===1)walk(c);});};
+    walk(h1);
+    var sib=[].slice.call(h1.parentElement.children),k=0;
+    sib.forEach(function(el){if(el!==h1&&el.tagName!=='svg'&&el.getBoundingClientRect().top<innerHeight&&k<5){el.classList.add('mo-hx');el.style.setProperty('--i',k++);}});
+  }
+  var sel='main h2,main article,main form,main details,main dl,main .tile,main .season,main .card,main .cal,main .chips,main .list>div,main .rows>div,main .steps li,main .three>div,main .split>div,main .facts,main .storm>div,main .callbox';
+  var els=[].slice.call(d.querySelectorAll(sel)).filter(function(el){return !el.closest('.mo-hx')&&!el.closest('h1')&&el.getBoundingClientRect().top>innerHeight*0.85;});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('mo-in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(el){var p=el.parentElement,idx=[].indexOf.call(p.children,el);el.style.setProperty('--i',Math.min(idx,4));el.classList.add('mo-rv');io.observe(el);});
+  setTimeout(function(){els.forEach(function(el){el.classList.add('mo-in');});},6000);
+  var vo=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('mo-paused',!e.isIntersecting);});});
+  [].forEach.call(d.querySelectorAll('svg'),function(s){vo.observe(s);});
+  d.addEventListener('visibilitychange',function(){[].forEach.call(d.querySelectorAll('svg'),function(s){if(d.hidden)s.classList.add('mo-paused');});});
+  [].forEach.call(d.querySelectorAll('form'),function(f){f.addEventListener('submit',function(){var b=f.querySelector('button[type=submit]');if(!b||!f.checkValidity())return;var t=b.textContent;b.textContent='Opening your email…';setTimeout(function(){b.textContent=t;},2600);});});
+  var cnt=d.querySelector('[data-count]');
+  if(cnt){var to=+cnt.getAttribute('data-count'),from=+cnt.getAttribute('data-from');if(!reduce){var t0=null,dur=1500;cnt.textContent=from+'°';setTimeout(function(){requestAnimationFrame(function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/dur,1),e=1-Math.pow(1-p,3);cnt.textContent=Math.round(from+(to-from)*e)+'°';if(p<1)requestAnimationFrame(step);});},500);}}
+})();
 </script>
 </body>
 </html>
