@@ -7,118 +7,145 @@
 <title>Arctic Air Heating &amp; Cooling | Linthicum, MD</title>
 <meta name="description" content="Concept design for Arctic Air Heating &amp; Cooling. Not the company's official website.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
-<style>:root{--bg:#0b1f3a;--pan:#12305a;--ink:#ffffff;--mu:#cfe0f5;--acc:#7fd3ff;--ai:#03213a;--ln:#24467a;--fd:'Sora',Georgia,serif;--fb:'Manrope',system-ui,sans-serif;--dw:800;--r:999px}
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@600;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+html,body{background:var(--bg)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--fb);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit}ul{list-style:none}svg{display:block;max-width:100%;height:auto}
-.notice{background:var(--ink);color:var(--bg);font-size:13px;line-height:1.45;text-align:center;padding:9px 16px}
-.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
-h1,h2,h3{font-family:var(--fd);font-weight:var(--dw);line-height:1.06;letter-spacing:-.015em;text-wrap:balance;overflow-wrap:break-word}
-h1{font-size:clamp(34px,5.4vw,70px)}
-h2{font-size:clamp(28px,3.4vw,44px);margin-bottom:16px}
-h3{font-size:clamp(19px,1.7vw,23px);line-height:1.25;margin-bottom:6px}
-p{max-width:64ch}
-.kick{font:700 14px/1.4 var(--fb);letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin-bottom:16px;display:block}
-.lede{font-size:clamp(18px,1.5vw,20px);color:var(--mu);margin-top:18px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border-radius:var(--r);font:700 16px/1.2 var(--fb);text-decoration:none;border:2px solid transparent;cursor:pointer}
-.btn-p{background:var(--acc);color:var(--ai)}
-.btn-g{border-color:currentColor;color:var(--ink);background:transparent}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.tag{display:inline-block;margin-left:6px;padding:1px 8px;border:1px dashed currentColor;border-radius:99px;font:600 12px/1.6 var(--fb);opacity:.85;white-space:nowrap;vertical-align:middle}
-.sec{padding:clamp(60px,8vw,110px) 0}
-.hd{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--ln)}
-.hd-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
-.logo{font:var(--dw) 21px/1.1 var(--fd);text-decoration:none}
-.hd nav{display:flex;align-items:center;gap:22px}
-.hd nav a:not(.btn){text-decoration:none;font-weight:600;font-size:15px}
-.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:28px}
-.svc li{background:var(--pan);border:1px solid var(--ln);border-radius:var(--r);padding:24px}
-.svc p{color:var(--mu)}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.chips li{padding:7px 15px;border:1px solid var(--ln);border-radius:99px;background:var(--pan);font-size:15px}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{color:var(--ink);font:400 17px/1.6 var(--fb);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+a{color:inherit;text-underline-offset:.2em}ul{list-style:none}img,svg,video{display:block;max-width:100%}
+::selection{background:var(--sel);color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.notice{background:#111;color:#fff;font:400 13px/1.45 var(--fb);text-align:center;padding:9px 16px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+p{max-width:66ch}
+.tag{display:inline-block;margin-left:8px;padding:1px 9px;border:1px dashed currentColor;border-radius:99px;font:500 12px/1.6 var(--fb);letter-spacing:0;text-transform:none;opacity:.85;white-space:nowrap;vertical-align:middle}
 .qf{display:grid;gap:14px}
-.qf label{display:grid;gap:6px;font-weight:700;font-size:15px}
-.qf input,.qf select,.qf textarea{width:100%;font:400 16px/1.4 var(--fb);padding:12px 14px;border:1.5px solid var(--ln);border-radius:calc(var(--r)*.6);background:var(--pan);color:var(--ink)}
-.qf input:focus,.qf select:focus,.qf textarea:focus{outline:3px solid var(--acc);outline-offset:1px}
+.qf label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.qf input,.qf select,.qf textarea{width:100%;font:400 16px/1.4 var(--fb);padding:12px 14px;border:1.5px solid var(--fline);border-radius:var(--fr);background:var(--fbg);color:var(--fink)}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:3px solid var(--focus);outline-offset:1px}
 .qf .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.qf .btn{justify-self:start}
-.fine{font-size:14px;color:var(--mu)}
-.big{font:var(--dw) clamp(24px,3vw,34px)/1.15 var(--fd);text-decoration:none;display:inline-block;margin-top:10px}
-.two{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start}
-.ft{padding:32px 0 40px;border-top:1px solid var(--ln);font-size:15px}
-.ft .wrap{display:flex;flex-wrap:wrap;gap:10px 26px}
-.ft a{text-decoration:none}
+.qf .err{display:none;font-size:14px;font-weight:600;color:var(--errc)}
+.qf.bad .err{display:block}
+.fine{font-size:14px;opacity:.85}
 .mbar{display:none}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:26px}.gal.one{grid-template-columns:minmax(0,640px)}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);border:1px solid var(--ln);background:var(--pan);display:block}.gal-note{margin-top:12px}
-.ill .s-a{stroke:var(--acc)}.ill .s-i{stroke:var(--ink)}.ill .s-m{stroke:var(--mu)}.ill .f-a{fill:var(--acc)}.ill .f-p{fill:var(--pan)}.ill .f-b{fill:var(--bg)}
-.ill .d{stroke-dasharray:100;stroke-dashoffset:100}
-@keyframes k-draw{to{stroke-dashoffset:0}}
-@keyframes k-flick{0%,100%{transform:scale(1,1)}40%{transform:scale(.92,1.1)}70%{transform:scale(1.05,.95)}}
-@keyframes k-spin{to{transform:rotate(360deg)}}
-@keyframes k-flow{0%,100%{opacity:.3}50%{opacity:1}}
-html.mo .ill .d{animation:k-draw 1.2s cubic-bezier(.16,1,.3,1) both}
-html:not(.mo) .ill .d{stroke-dashoffset:0}
-.ill .fl{transform-box:fill-box;transform-origin:center bottom;animation:k-flick 1.3s ease-in-out infinite}
-.ill .spin{transform-box:fill-box;transform-origin:center;animation:k-spin 6s linear infinite}
-.ill .flow{animation:k-flow 2.4s ease-in-out infinite}
-@keyframes mo-rise{from{opacity:0;transform:translateY(18px)}}
-html.mo .mo-hx{animation:mo-rise .8s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--i)*90ms + 150ms)}
-html.mo .mo-rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
-html.mo .mo-rv.mo-in{opacity:1;transform:none}
-svg.mo-paused *{animation-play-state:paused!important}
-:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){
- html.mo .mo-hx{animation:none}html.mo .mo-rv{opacity:1;transform:none;transition:none}
- .ill *{animation:none!important}.ill .d{stroke-dashoffset:0}
-}
-@media (max-width:860px){.two,.hero-split,.side{grid-template-columns:1fr!important}}
+@keyframes rise{from{opacity:0;transform:translateY(24px);filter:blur(8px)}}
+html.mo .in{animation:rise .8s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i)*.12s + .1s)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
 @media (max-width:760px){
- .hd nav a:not(.btn){display:none}
  .qf .row2{grid-template-columns:1fr}
- .mbar{display:grid;grid-template-columns:1fr 1fr;position:sticky;bottom:0;z-index:30;background:var(--bg);border-top:1px solid var(--ln)}
- .mbar a{display:flex;align-items:center;justify-content:center;min-height:56px;font-weight:700;text-decoration:none}
- .mbar a:first-child{background:var(--acc);color:var(--ai)}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;position:sticky;bottom:0;z-index:40;background:var(--bg);border-top:1px solid var(--fline);padding-bottom:env(safe-area-inset-bottom)}
+ .mbar a{display:flex;align-items:center;justify-content:center;min-height:56px;font-weight:700;text-decoration:none;color:var(--ink)}
+ .mbar a:first-child{background:var(--cta);color:var(--ctai)}
 }
-.hero-c{text-align:center;padding:clamp(56px,8vw,120px) 0 40px}.hero-c p{margin-inline:auto}.hero-c .btns{justify-content:center}.hero-c .ill{width:min(280px,70%);margin:36px auto 0}</style>
+
+:root{--bg:#0F2A47;--ink:#0D2742;--mu:#405A74;--sel:rgba(217,72,15,.25);--focus:#D9480F;--k:1;
+--fd:'Familjen Grotesk',system-ui,sans-serif;--fb:'Atkinson Hyperlegible',system-ui,sans-serif;--fline:#9DB7CC;--fbg:#fff;--fink:#0D2742;--fr:12px;--errc:#A8320A;--cta:#D9480F;--ctai:#fff}
+body{background:#F3F8FB}
+.scene{position:relative;min-height:min(100svh,880px);color:color-mix(in srgb,#fff calc(var(--k)*100%),#0D2742);
+ background:color-mix(in srgb,#0F2A47 calc(var(--k)*100%),#BFE3F7);overflow:hidden;isolation:isolate}
+.scene svg.land{position:absolute;inset:auto 0 0 0;width:100%;height:62%;z-index:-1}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0}
+.mark{font:700 24px/1 var(--fd);letter-spacing:-.02em;text-decoration:none}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;border-radius:99px;background:#D9480F;color:#fff;font:700 16px/1.2 var(--fb);text-decoration:none;border:0;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18);transition:transform .15s cubic-bezier(.16,1,.3,1),filter .2s}
+.pill:hover{filter:brightness(1.08)}.pill:active{transform:scale(.97)}
+.copy{text-align:center;padding:36px 0 0}
+.copy h1{font:600 clamp(44px,7vw,92px)/.98 var(--fd);letter-spacing:-.035em}
+.copy h1 span{display:block}
+.copy h1 .b{color:color-mix(in srgb,#9CC8E8 calc(var(--k)*100%),#4B6A86)}
+.copy p{margin:22px auto 0;max-width:36rem;font-size:19px;opacity:.88}
+.dock{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);display:grid;justify-items:center;gap:12px;width:min(520px,92vw)}
+.tog{display:grid;grid-template-columns:1fr 1fr;width:100%;padding:4px;border-radius:16px;background:rgba(255,255,255,.28);border:1px solid rgba(255,255,255,.4);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.tog button{position:relative;border:0;background:transparent;border-radius:12px;padding:12px 8px;font:700 19px/1.1 var(--fd);color:inherit;cursor:pointer}
+.tog button small{display:block;font:400 14px/1.3 var(--fb);opacity:.8;margin-top:3px}
+.tog button[aria-pressed=true]{background:#fff;color:#0D2742;box-shadow:0 4px 14px rgba(13,39,66,.2)}
+.tog button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.list{font-size:16px;text-align:center;min-height:2.6em;max-width:34rem}
+.snow circle{opacity:var(--k)}
+.win{fill:color-mix(in srgb,#FFC266 calc(var(--k)*100%),#DDEFF9)}
+.sun{opacity:calc(1 - var(--k))}
+.moon{opacity:var(--k)}
+html.mo .snow circle{animation:fall 7s linear infinite}
+@keyframes fall{from{transform:translateY(-40px)}to{transform:translateY(300px)}}
+.sec{padding:110px 0}
+.sec h2{font:600 clamp(36px,4.4vw,58px)/1 var(--fd);letter-spacing:-.03em;margin-bottom:14px}
+.two{display:grid;grid-template-columns:1fr 1.2fr;gap:64px;align-items:start}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+dl div{padding:22px 0;border-top:1px solid #C7D8E5}
+dt{font:600 23px/1.2 var(--fd)}dd{color:var(--mu);margin-top:4px}
+.about{background:#fff}
+.team{border-radius:24px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 6px 20px rgba(13,39,66,.14)}
+.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.towns li{padding:8px 16px;border-radius:99px;background:#E1EEF7;font-weight:700}
+.qt .big{font:600 clamp(30px,3.6vw,44px)/1 var(--fd);text-decoration:none;display:block;margin-top:18px;color:#0D2742}
+.qt .pill,.qt .btn{justify-self:start}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 28px;border-radius:99px;background:#D9480F;color:#fff;font:700 16px/1.2 var(--fb);border:0;cursor:pointer}
+.ft{background:#0F2A47;color:#fff;padding:34px 0 44px;font-size:15px}
+.ft-in{display:flex;flex-wrap:wrap;gap:10px 28px}.ft a{text-decoration:none}
+@media (max-width:860px){.two,dl{grid-template-columns:1fr}.top .pill{display:none}.dock{position:relative;left:auto;bottom:auto;transform:none;margin:28px auto 0}.scene{min-height:auto;padding-bottom:300px}}
+</style>
 </head>
 <body>
 <div class="notice">Concept design prepared for Arctic Air Heating &amp; Cooling by Monis, Vertex. This is not the company's official website.</div>
-<header class="hd"><div class="wrap hd-in"><a class="logo" href="#top">Arctic Air Heating &amp; Cooling</a>
-<nav aria-label="Main"><a href="#services">Services</a><a href="#area">Service area</a><a href="#about">About</a><a class="btn btn-p" href="tel:+14108594142">(410) 859-4142</a></nav></div></header><main id="top"><section class="wrap hero-c"><span class="kick mo-hx" style="--i:0">Serving Baltimore, Anne Arundel and Howard Counties since 1994<span class="tag">confirm with owner</span></span>
-<h1 class="mo-hx" style="--i:1">Boilers, heat pumps and central air, fixed right and priced fairly.</h1><p class="lede mo-hx" style="--i:1">Repairs, replacements and new installs for homes around Linthicum, with maintenance agreements that keep systems running all year.</p><div class="btns mo-hx" style="--i:2"><a class="btn btn-p" href="tel:+14108594142">Call (410) 859-4142</a><a class="btn btn-g" href="#quote">Request a quote</a></div><svg class="ill" viewBox="0 0 320 300" role="img" aria-label="Drawing of a house with a snowflake">
-<path class="s-i d" d="M50 150 L160 60 L270 150 V260 H50 Z" fill="none" stroke-width="6" pathLength="100" stroke-linejoin="round"/>
-<rect class="s-m d" x="135" y="190" width="50" height="70" fill="none" stroke-width="5" pathLength="100"/>
-<g class="spin s-a" stroke-width="6" stroke-linecap="round" fill="none"><path d="M160 105 V165 M134 120 L186 150 M134 150 L186 120"/></g>
-</svg></section>
-<section class="sec" id="services" style="border-top:1px solid var(--ln)"><div class="wrap"><h2 class="mo-rv">What we do</h2><p class="lede">Financing and equipment rebates available.</p><ul class="svc"><li class="mo-rv"><h3>Boilers</h3><p>Replacement and installation.</p></li><li class="mo-rv"><h3>Heat pumps</h3><p>Repair, replacement and installation.</p></li><li class="mo-rv"><h3>Central air conditioning</h3><p>Repair, replacement and installation.</p></li><li class="mo-rv"><h3>Ductless systems</h3><p>Comfort for rooms the ductwork never reached.</p></li><li class="mo-rv"><h3>Water heaters</h3><p>Replacement and installation.</p></li><li class="mo-rv"><h3>Duct design and installation</h3><p>Ductwork planned for the system, not squeezed in after.</p></li><li class="mo-rv"><h3>Maintenance agreements</h3><p>Preventive visits that catch problems early.</p></li></ul></div></section>
-<section class="sec" id="photos" style="border-top:1px solid var(--ln)"><div class="wrap"><h2 class="mo-rv">Our team</h2><div class="gal one"><img src="https://static.wixstatic.com/media/e4a568_368eb3000474455a9e2dfd5299121667.jpg/v1/fill/w_600,h_456,al_c,q_85/e4a568_368eb3000474455a9e2dfd5299121667.jpg" alt="Photo from Arctic Air Heating &amp; Cooling's current website" loading="lazy" onerror="var g=this.parentNode;this.remove();if(!g.querySelector('img'))g.closest('section').remove()"></div><p class="fine gal-note">Photos from Arctic Air Heating &amp; Cooling's current website.</p></div></section>
-<section class="sec" id="area" style="border-top:1px solid var(--ln)"><div class="wrap two"><div><h2 class="mo-rv">Where we work</h2></div><ul class="chips mo-rv"><li>Linthicum</li><li>Baltimore County</li><li>Anne Arundel County</li><li>Howard County</li><li>Millersville</li></ul></div></section>
-<section class="sec" id="about" style="border-top:1px solid var(--ln)"><div class="wrap two"><h2 class="mo-rv">About Arctic Air</h2><p class="lede mo-rv">Arctic Air Heating &amp; Cooling has served the Baltimore area since 1994. Customers mention fair pricing and technicians who show up when they say they will. Rebates are available on qualifying equipment, and financing is offered.</p></div></section>
-<section class="sec" id="quote" style="border-top:1px solid var(--ln)"><div class="wrap two"><div><h2>Get a quote</h2>
-<p class="lede">Tell us what's going on and we'll get back to you.</p><a class="big" href="tel:+14108594142">(410) 859-4142</a><p style="margin-top:8px"><a href="mailto:arcticairmd@hotmail.com">arcticairmd@hotmail.com</a></p></div><form class="qf" id="qf" novalidate>
-<div class="row2"><label>Name<input name="name" required autocomplete="name"></label>
+<main id="top">
+<section class="scene" id="scene">
+<header class="wrap top"><a class="mark" href="#top">Arctic Air</a><a class="pill" href="tel:+14108594142">(410) 859-4142</a></header>
+<div class="wrap copy"><h1 class="in" style="--i:1"><span>Warm in January.</span><span class="b">Cool in July.</span></h1>
+<p class="in" style="--i:2">Boilers, heat pumps and central air for homes around Linthicum and the Baltimore area, from the crew customers call fair and on time.</p></div>
+<svg class="land" viewBox="0 0 1600 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<circle class="sun" cx="1260" cy="150" r="70" fill="#FFD166"/>
+<circle class="moon" cx="1260" cy="150" r="46" fill="#E8F1F8"/>
+<path d="M0 420 Q400 360 800 400 T1600 380 V560 H0Z" style="fill:color-mix(in srgb,#E8F1F8 calc(var(--k)*100%),#7FB069)"/>
+<g transform="translate(610 210)">
+<path d="M0 150 L190 30 L380 150 Z" fill="#2B3A4A"/>
+<rect x="30" y="150" width="320" height="190" style="fill:color-mix(in srgb,#3A4E63 calc(var(--k)*100%),#F5F1E8)"/>
+<rect class="win" x="70" y="190" width="70" height="60" rx="4"/><rect class="win" x="240" y="190" width="70" height="60" rx="4"/>
+<rect x="160" y="240" width="60" height="100" fill="#2B3A4A"/>
+<rect x="400" y="270" width="96" height="70" rx="6" fill="#C9D3DC" stroke="#2B3A4A" stroke-width="4"/>
+<circle cx="448" cy="305" r="24" fill="none" stroke="#2B3A4A" stroke-width="4"/>
+</g>
+<g class="snow" fill="#fff"><circle cx="120" cy="40" r="4"/><circle cx="300" cy="10" r="3"/><circle cx="520" cy="60" r="5"/><circle cx="880" cy="20" r="3"/><circle cx="1040" cy="70" r="4"/><circle cx="1420" cy="30" r="5"/><circle cx="1500" cy="90" r="3"/><circle cx="220" cy="120" r="3"/><circle cx="700" cy="110" r="4"/></g>
+</svg>
+<div class="dock"><div class="tog" role="group" aria-label="Season">
+<button type="button" data-k="1" aria-pressed="true">Winter<small>No heat? We fix it.</small></button>
+<button type="button" data-k="0" aria-pressed="false">Summer<small>AC down? Same day call.</small></button></div>
+<p class="list" id="slist">In winter: boiler repair and replacement, heat pumps, water heaters.</p>
+<a class="pill" href="#quote">Request a quote</a></div>
+</section>
+<section class="sec" id="services"><div class="wrap two"><div><h2>Repairs, replacements and new installs</h2><p style="color:var(--mu)">Financing and rebates on qualifying equipment are available.</p></div><dl><div><dt>Boilers</dt><dd>Replacement and installation.</dd></div><div><dt>Heat pumps</dt><dd>Repair, replacement and installation.</dd></div><div><dt>Central air conditioning</dt><dd>Repair, replacement and installation.</dd></div><div><dt>Ductless systems</dt><dd>Comfort for rooms the ductwork never reached.</dd></div><div><dt>Water heaters</dt><dd>Replacement and installation.</dd></div><div><dt>Duct design and installation</dt><dd>Ductwork planned for the system, not squeezed in after.</dd></div><div><dt>Maintenance agreements</dt><dd>Preventive visits that catch problems early.</dd></div></dl></div></section>
+<section class="sec about" id="about"><div class="wrap two"><div class="team" data-photos><figure><img src="https://static.wixstatic.com/media/e4a568_368eb3000474455a9e2dfd5299121667.jpg/v1/fill/w_600,h_456,al_c,q_85/e4a568_368eb3000474455a9e2dfd5299121667.jpg" alt="Team photo from Arctic Air Heating &amp; Cooling's current website" loading="lazy" onerror="var f=this.closest('figure'),g=f.parentNode;f.remove();if(!g.querySelector('img')){var s=g.closest('[data-photos]');if(s)s.remove()}"></figure></div><div><h2>Since 1994<span class="tag">confirm with owner</span></h2><p style="color:var(--mu)">Arctic Air Heating &amp; Cooling has served the Baltimore area since 1994. Customers mention fair pricing and technicians who show up when they say they will. Rebates are available on qualifying equipment, and financing is offered.</p><ul class="towns"><li>Linthicum</li><li>Baltimore County</li><li>Anne Arundel County</li><li>Howard County</li><li>Millersville</li></ul></div></div></section>
+<section class="sec qt" id="quote"><div class="wrap two"><div><h2>Get a quote</h2><p style="color:var(--mu)">Tell us what's going on. For a no-heat call, phone us.</p><a class="big" href="tel:+14108594142">(410) 859-4142</a><p style="margin-top:8px"><a href="mailto:arcticairmd@hotmail.com">arcticairmd@hotmail.com</a></p></div><form class="qf" id="quote-form" novalidate>
+<div class="row2"><label>Your name<input name="name" required autocomplete="name"></label>
 <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label></div>
 <label>Address<input name="address" required autocomplete="street-address"></label>
 <label>What do you need?<select name="service" required><option value="">Choose one</option><option>Repair</option><option>Replacement quote</option><option>Boiler</option><option>Heat pump</option><option>Central air</option><option>Ductless</option><option>Maintenance agreement</option><option>Other</option></select></label>
 <label>Details<textarea name="details" rows="4"></textarea></label>
-<button class="btn btn-p" type="submit">Send request</button>
-<p class="fine">Sends an email to arcticairmd@hotmail.com from your mail app.</p>
+<p class="err" role="alert">Add your name, phone, address and the service you need, then send again.</p>
+<button class="btn" type="submit">Send request</button>
+<p class="fine">This opens an email to arcticairmd@hotmail.com in your mail app.</p>
 </form></div></section>
 </main>
-<footer class="ft"><div class="wrap"><strong>Arctic Air Heating &amp; Cooling</strong><a href="tel:+14108594142">(410) 859-4142</a><a href="mailto:arcticairmd@hotmail.com">arcticairmd@hotmail.com</a><span>Concept design by Monis, Vertex</span></div></footer>
-<nav class="mbar" aria-label="Quick contact"><a href="tel:+14108594142">Call now</a><a href="#quote">Get a quote</a></nav>
+<footer class="ft"><div class="wrap ft-in"><strong>Arctic Air Heating &amp; Cooling</strong><a href="tel:+14108594142">(410) 859-4142</a><a href="mailto:arcticairmd@hotmail.com">arcticairmd@hotmail.com</a><span>Concept design by Monis, Vertex</span></div></footer>
+<script>window.__VX=function(rm){
+var s=document.getElementById('scene'),l=document.getElementById('slist'),bs=s.querySelectorAll('.tog button'),k=1,raf;
+var txt={1:'In winter: boiler repair and replacement, heat pumps, water heaters.',0:'In summer: central air, heat pumps, ductless systems and maintenance visits.'};
+function set(t){bs.forEach(function(b){b.setAttribute('aria-pressed',String(+b.dataset.k===t))});l.textContent=txt[t];
+if(rm){k=t;s.style.setProperty('--k',k);return}cancelAnimationFrame(raf);var a=k,t0=performance.now();
+(function step(n){var x=Math.min(1,(n-t0)/700),e=1-Math.pow(1-x,3);k=a+(t-a)*e;s.style.setProperty('--k',k.toFixed(3));if(x<1)raf=requestAnimationFrame(step)})(t0)}
+bs.forEach(function(b){b.addEventListener('click',function(){set(+b.dataset.k)})});
+};
+</script><nav class="mbar" aria-label="Quick contact"><a href="tel:+14108594142">Call now</a><a href="#quote">Get a quote</a></nav>
 <script>
-(function(){var d=document.documentElement;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('mo');
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('mo-in');io.unobserve(e.target)}})},{threshold:.12});
-document.querySelectorAll('.mo-rv').forEach(function(el){io.observe(el)});
-var so=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('mo-paused',!e.isIntersecting)})});
-document.querySelectorAll('svg.ill').forEach(function(s){so.observe(s)});
-document.querySelectorAll('form.qf').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();if(!f.checkValidity()){f.reportValidity();return}
+(function(){
+var d=document.documentElement,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+d.classList.add(rm?'rm':'mo');
+document.querySelectorAll('form.qf').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();
+if(!f.checkValidity()){f.classList.add('bad');f.reportValidity();return}f.classList.remove('bad');
 var g=function(n){return (f.elements[n]&&f.elements[n].value)||''};
 var b='Name: '+g('name')+'\nPhone: '+g('phone')+'\nAddress: '+g('address')+'\nService: '+g('service')+'\n\n'+g('details');
-location.href='mailto:arcticairmd@hotmail.com?subject='+encodeURIComponent('Quote request: '+g('service'))+'&body='+encodeURIComponent(b)})});})();
+location.href='mailto:arcticairmd@hotmail.com?subject='+encodeURIComponent('Quote request: '+g('service'))+'&body='+encodeURIComponent(b)})});
+window.__VX&&window.__VX(rm);
+})();
 </script>
 </body>
 </html>

@@ -7,121 +7,117 @@
 <title>First Response Heating &amp; Air Conditioning | Joppa, MD</title>
 <meta name="description" content="Concept design for First Response Heating &amp; Air Conditioning. Not the company's official website.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Work+Sans:wght@400;700&display=swap" rel="stylesheet">
-<style>:root{--bg:#fff7ef;--pan:#ffffff;--ink:#2a1d14;--mu:#5c4a3c;--acc:#b4400f;--ai:#ffffff;--ln:#ecd9c6;--fd:'DM Serif Display',Georgia,serif;--fb:'Work Sans',system-ui,sans-serif;--dw:400;--r:14px}
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+html,body{background:var(--bg)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--fb);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit}ul{list-style:none}svg{display:block;max-width:100%;height:auto}
-.notice{background:var(--ink);color:var(--bg);font-size:13px;line-height:1.45;text-align:center;padding:9px 16px}
-.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
-h1,h2,h3{font-family:var(--fd);font-weight:var(--dw);line-height:1.06;letter-spacing:-.015em;text-wrap:balance;overflow-wrap:break-word}
-h1{font-size:clamp(34px,5.4vw,70px)}
-h2{font-size:clamp(28px,3.4vw,44px);margin-bottom:16px}
-h3{font-size:clamp(19px,1.7vw,23px);line-height:1.25;margin-bottom:6px}
-p{max-width:64ch}
-.kick{font:700 14px/1.4 var(--fb);letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin-bottom:16px;display:block}
-.lede{font-size:clamp(18px,1.5vw,20px);color:var(--mu);margin-top:18px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border-radius:var(--r);font:700 16px/1.2 var(--fb);text-decoration:none;border:2px solid transparent;cursor:pointer}
-.btn-p{background:var(--acc);color:var(--ai)}
-.btn-g{border-color:currentColor;color:var(--ink);background:transparent}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.tag{display:inline-block;margin-left:6px;padding:1px 8px;border:1px dashed currentColor;border-radius:99px;font:600 12px/1.6 var(--fb);opacity:.85;white-space:nowrap;vertical-align:middle}
-.sec{padding:clamp(60px,8vw,110px) 0}
-.hd{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--ln)}
-.hd-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
-.logo{font:var(--dw) 21px/1.1 var(--fd);text-decoration:none}
-.hd nav{display:flex;align-items:center;gap:22px}
-.hd nav a:not(.btn){text-decoration:none;font-weight:600;font-size:15px}
-.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:28px}
-.svc li{background:var(--pan);border:1px solid var(--ln);border-radius:var(--r);padding:24px}
-.svc p{color:var(--mu)}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.chips li{padding:7px 15px;border:1px solid var(--ln);border-radius:99px;background:var(--pan);font-size:15px}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{color:var(--ink);font:400 17px/1.6 var(--fb);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+a{color:inherit;text-underline-offset:.2em}ul{list-style:none}img,svg,video{display:block;max-width:100%}
+::selection{background:var(--sel);color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.notice{background:#111;color:#fff;font:400 13px/1.45 var(--fb);text-align:center;padding:9px 16px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+p{max-width:66ch}
+.tag{display:inline-block;margin-left:8px;padding:1px 9px;border:1px dashed currentColor;border-radius:99px;font:500 12px/1.6 var(--fb);letter-spacing:0;text-transform:none;opacity:.85;white-space:nowrap;vertical-align:middle}
 .qf{display:grid;gap:14px}
-.qf label{display:grid;gap:6px;font-weight:700;font-size:15px}
-.qf input,.qf select,.qf textarea{width:100%;font:400 16px/1.4 var(--fb);padding:12px 14px;border:1.5px solid var(--ln);border-radius:calc(var(--r)*.6);background:var(--pan);color:var(--ink)}
-.qf input:focus,.qf select:focus,.qf textarea:focus{outline:3px solid var(--acc);outline-offset:1px}
+.qf label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.qf input,.qf select,.qf textarea{width:100%;font:400 16px/1.4 var(--fb);padding:12px 14px;border:1.5px solid var(--fline);border-radius:var(--fr);background:var(--fbg);color:var(--fink)}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:3px solid var(--focus);outline-offset:1px}
 .qf .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.qf .btn{justify-self:start}
-.fine{font-size:14px;color:var(--mu)}
-.big{font:var(--dw) clamp(24px,3vw,34px)/1.15 var(--fd);text-decoration:none;display:inline-block;margin-top:10px}
-.two{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start}
-.ft{padding:32px 0 40px;border-top:1px solid var(--ln);font-size:15px}
-.ft .wrap{display:flex;flex-wrap:wrap;gap:10px 26px}
-.ft a{text-decoration:none}
+.qf .err{display:none;font-size:14px;font-weight:600;color:var(--errc)}
+.qf.bad .err{display:block}
+.fine{font-size:14px;opacity:.85}
 .mbar{display:none}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:26px}.gal.one{grid-template-columns:minmax(0,640px)}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);border:1px solid var(--ln);background:var(--pan);display:block}.gal-note{margin-top:12px}
-.ill .s-a{stroke:var(--acc)}.ill .s-i{stroke:var(--ink)}.ill .s-m{stroke:var(--mu)}.ill .f-a{fill:var(--acc)}.ill .f-p{fill:var(--pan)}.ill .f-b{fill:var(--bg)}
-.ill .d{stroke-dasharray:100;stroke-dashoffset:100}
-@keyframes k-draw{to{stroke-dashoffset:0}}
-@keyframes k-flick{0%,100%{transform:scale(1,1)}40%{transform:scale(.92,1.1)}70%{transform:scale(1.05,.95)}}
-@keyframes k-spin{to{transform:rotate(360deg)}}
-@keyframes k-flow{0%,100%{opacity:.3}50%{opacity:1}}
-html.mo .ill .d{animation:k-draw 1.2s cubic-bezier(.16,1,.3,1) both}
-html:not(.mo) .ill .d{stroke-dashoffset:0}
-.ill .fl{transform-box:fill-box;transform-origin:center bottom;animation:k-flick 1.3s ease-in-out infinite}
-.ill .spin{transform-box:fill-box;transform-origin:center;animation:k-spin 6s linear infinite}
-.ill .flow{animation:k-flow 2.4s ease-in-out infinite}
-@keyframes mo-rise{from{opacity:0;transform:translateY(18px)}}
-html.mo .mo-hx{animation:mo-rise .8s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--i)*90ms + 150ms)}
-html.mo .mo-rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
-html.mo .mo-rv.mo-in{opacity:1;transform:none}
-svg.mo-paused *{animation-play-state:paused!important}
-:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){
- html.mo .mo-hx{animation:none}html.mo .mo-rv{opacity:1;transform:none;transition:none}
- .ill *{animation:none!important}.ill .d{stroke-dashoffset:0}
-}
-@media (max-width:860px){.two,.hero-split,.side{grid-template-columns:1fr!important}}
+@keyframes rise{from{opacity:0;transform:translateY(24px);filter:blur(8px)}}
+html.mo .in{animation:rise .8s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i)*.12s + .1s)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
 @media (max-width:760px){
- .hd nav a:not(.btn){display:none}
  .qf .row2{grid-template-columns:1fr}
- .mbar{display:grid;grid-template-columns:1fr 1fr;position:sticky;bottom:0;z-index:30;background:var(--bg);border-top:1px solid var(--ln)}
- .mbar a{display:flex;align-items:center;justify-content:center;min-height:56px;font-weight:700;text-decoration:none}
- .mbar a:first-child{background:var(--acc);color:var(--ai)}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;position:sticky;bottom:0;z-index:40;background:var(--bg);border-top:1px solid var(--fline);padding-bottom:env(safe-area-inset-bottom)}
+ .mbar a{display:flex;align-items:center;justify-content:center;min-height:56px;font-weight:700;text-decoration:none;color:var(--ink)}
+ .mbar a:first-child{background:var(--cta);color:var(--ctai)}
 }
-.hero-t{padding:clamp(48px,7vw,96px) 0 0}.tiles{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px;margin-top:36px}.tiles>div{background:var(--pan);border:1px solid var(--ln);border-radius:var(--r);padding:22px}.tiles strong{display:block;font:var(--dw) 22px/1.2 var(--fd)}@media (max-width:860px){.tiles{grid-template-columns:1fr}}</style>
+
+:root{--bg:#EEF5F1;--moss:#2C5A4C;--loam:#5B4334;--clay:#8A6247;--amber:#F0A23B;--ink:#14231E;--mu:#3E5249;--sel:rgba(240,162,59,.4);--focus:#2C5A4C;
+--fd:'Bricolage Grotesque',system-ui,sans-serif;--fb:'Figtree',system-ui,sans-serif;--fline:#A9C2B7;--fbg:#fff;--fink:#14231E;--fr:10px;--errc:#9A3412;--cta:#F0A23B;--ctai:#14231E}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0}
+.mark{font:700 22px/1.1 var(--fd);letter-spacing:-.02em;text-decoration:none}
+.mark small{display:block;font:500 13px/1.3 var(--fb);color:var(--mu);letter-spacing:0}
+.top nav{display:flex;gap:24px;align-items:center;font-weight:600;font-size:15px}.top nav a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 26px;border-radius:99px;background:var(--amber);color:#14231E;font:700 16px/1.2 var(--fb);text-decoration:none;border:0;cursor:pointer;box-shadow:0 4px 14px rgba(20,35,30,.18);transition:transform .15s cubic-bezier(.16,1,.3,1),filter .2s}
+.btn:hover{filter:brightness(1.05)}.btn:active{transform:scale(.97)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;padding:30px 0 0}
+.hero h1{font:700 clamp(44px,6.4vw,86px)/.96 var(--fd);letter-spacing:-.04em;color:var(--moss)}
+.hero p{font-size:clamp(18px,1.5vw,20px);color:var(--mu);margin-top:22px;max-width:32rem}
+.acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px;align-items:center}
+.acts a.t{font-weight:700;text-decoration:none}
+.cut{width:100%}
+.loop{stroke-dasharray:1400;stroke-dashoffset:0}
+html.mo .loop{animation:dig 2.6s cubic-bezier(.16,1,.3,1) .4s both}
+@keyframes dig{from{stroke-dashoffset:1400}to{stroke-dashoffset:0}}
+.ground{background:var(--loam);color:#F5EDE6;padding:100px 0}
+.ground h2,.sec h2{font:700 clamp(36px,4.4vw,58px)/1 var(--fd);letter-spacing:-.035em;margin-bottom:14px}
+.svl{display:grid;grid-template-columns:1fr 1fr 1fr;gap:34px 40px;margin-top:36px}
+.svl h3{font:700 24px/1.15 var(--fd);color:#F7C98A}
+.svl p{color:#E4D6CB;margin-top:6px}
+.pics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:48px}
+.pics figure{aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#6C5242}
+.sec{padding:100px 0}
+.two{display:grid;grid-template-columns:1fr 1.2fr;gap:64px;align-items:start}
+.towns{font:600 clamp(22px,2.4vw,30px)/1.4 var(--fd);color:var(--moss);letter-spacing:-.02em}
+.qt{background:var(--moss);color:#fff;--fline:#7FA597;--focus:#F0A23B;--errc:#FFD39A}
+.qt .big{font:700 clamp(30px,3.6vw,46px)/1 var(--fd);text-decoration:none;display:block;margin-top:18px;color:#F7C98A}
+.qt .btn{justify-self:start}
+.ft{background:#1E3F35;color:#fff;padding:30px 0 44px;font-size:15px}.ft-in{display:flex;flex-wrap:wrap;gap:10px 28px}.ft a{text-decoration:none}
+@media (max-width:900px){.hero,.two{grid-template-columns:1fr}.svl{grid-template-columns:1fr 1fr}.pics{grid-template-columns:1fr 1fr}.top nav a:not(.btn){display:none}}
+@media (max-width:560px){.svl,.pics{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="notice">Concept design prepared for First Response Heating &amp; Air Conditioning by Monis, Vertex. This is not the company's official website.</div>
-<header class="hd"><div class="wrap hd-in"><a class="logo" href="#top">First Response Heating &amp; Air Conditioning</a>
-<nav aria-label="Main"><a href="#services">Services</a><a href="#area">Service area</a><a href="#about">About</a><a class="btn btn-p" href="tel:+14106763536">(410) 676-3536</a></nav></div></header><main id="top"><section class="wrap hero-t"><span class="kick mo-hx" style="--i:0">Allied-Phillips, Inc. Woman owned, serving Harford County since 1990<span class="tag">confirm with owner</span></span>
-<h1 class="mo-hx" style="--i:1">Heat pumps, geothermal and ductless comfort across Harford County.</h1><p class="lede mo-hx" style="--i:1">Heating and air conditioning installation and repair for Bel Air, Towson, Perry Hall and the towns between, with spring and fall maintenance visits.</p><div class="btns mo-hx" style="--i:2"><a class="btn btn-p" href="tel:+14106763536">Call (410) 676-3536</a><a class="btn btn-g" href="#quote">Request a quote</a></div>
-<div class="tiles"><div class="mo-rv"><svg class="ill" viewBox="0 0 320 300" role="img" aria-label="Drawing of an outdoor heat pump">
-<rect class="s-i d" x="50" y="80" width="220" height="170" rx="12" fill="none" stroke-width="5" pathLength="100"/>
-<circle class="s-a d" cx="160" cy="165" r="60" fill="none" stroke-width="5" pathLength="100"/>
-<g class="spin s-a" stroke-width="7" stroke-linecap="round" fill="none"><path d="M160 165 L160 120 M160 165 L199 187 M160 165 L121 187"/></g>
-<path class="s-m d" d="M70 270 H250" stroke-width="5" pathLength="100" fill="none"/>
-</svg></div><div class="mo-rv"><strong>Trane Comfort Specialist</strong><p class="fine">Also Amana, Rheem and Mitsubishi.</p></div>
-<div class="mo-rv"><strong>Spring and fall</strong><p class="fine">Maintenance agreements with two inspections a year.</p></div></div></section>
-<section class="sec" id="services" style="border-top:1px solid var(--ln)"><div class="wrap"><h2 class="mo-rv">What we do</h2><ul class="svc"><li class="mo-rv"><h3>Heating</h3><p>Installation and repair of furnaces and heating systems.</p></li><li class="mo-rv"><h3>Air conditioning</h3><p>Installation and repair.</p></li><li class="mo-rv"><h3>Heat pumps</h3><p>Standard and geothermal heat pumps.</p></li><li class="mo-rv"><h3>Ductless systems</h3><p>Including Mitsubishi ductless.</p></li><li class="mo-rv"><h3>Indoor air quality</h3><p>Air cleaners, humidifiers and filters.</p></li><li class="mo-rv"><h3>Maintenance agreements</h3><p>Spring and fall inspections.</p></li></ul></div></section>
-<section class="sec" id="photos" style="border-top:1px solid var(--ln)"><div class="wrap"><h2 class="mo-rv">On the job</h2><div class="gal"><img src="https://alliedphillips.com/images/img1.jpg" alt="Photo from First Response Heating &amp; Air Conditioning's current website" loading="lazy" onerror="var g=this.parentNode;this.remove();if(!g.querySelector('img'))g.closest('section').remove()"><img src="https://alliedphillips.com/images/img2.jpg" alt="Photo from First Response Heating &amp; Air Conditioning's current website" loading="lazy" onerror="var g=this.parentNode;this.remove();if(!g.querySelector('img'))g.closest('section').remove()"><img src="https://alliedphillips.com/images/img3.jpg" alt="Photo from First Response Heating &amp; Air Conditioning's current website" loading="lazy" onerror="var g=this.parentNode;this.remove();if(!g.querySelector('img'))g.closest('section').remove()"></div><p class="fine gal-note">Photos from First Response Heating &amp; Air Conditioning's current website.</p></div></section>
-<section class="sec" id="area" style="border-top:1px solid var(--ln)"><div class="wrap two"><div><h2 class="mo-rv">Where we work</h2></div><ul class="chips mo-rv"><li>Joppa</li><li>Bel Air</li><li>Towson</li><li>Perry Hall</li><li>Parkville</li><li>Essex</li><li>Middle River</li><li>Cecil County</li></ul></div></section>
-<section class="sec" id="about" style="border-top:1px solid var(--ln)"><div class="wrap two"><h2 class="mo-rv">About First Response</h2><p class="lede mo-rv">First Response Heating &amp; Air Conditioning is the HVAC business of Allied-Phillips, Inc., started in 1990. It is woman owned and team operated, a Trane Comfort Specialist, and also works with Amana, Rheem and Mitsubishi equipment. Financing is available.</p></div></section>
-<section class="sec" id="quote" style="border-top:1px solid var(--ln)"><div class="wrap two"><div><h2>Get a quote</h2>
-<p class="lede">Tell us what's going on and we'll get back to you.</p><a class="big" href="tel:+14106763536">(410) 676-3536</a><p style="margin-top:8px"><a href="mailto:sonja@alliedphillips.com">sonja@alliedphillips.com</a></p></div><form class="qf" id="qf" novalidate>
-<div class="row2"><label>Name<input name="name" required autocomplete="name"></label>
+<main id="top">
+<header class="wrap top"><a class="mark" href="#top">First Response<small>Heating &amp; Air Conditioning, by Allied-Phillips, Inc.</small></a>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#area">Towns</a><a class="btn" href="tel:+14106763536">(410) 676-3536</a></nav></header>
+<section class="wrap hero"><div><h1 class="in" style="--i:1">Heat pumps above ground and below it.</h1>
+<p class="in" style="--i:2">Geothermal, ductless and standard heat pumps, furnaces and air conditioning across Harford, Baltimore and Cecil Counties. Woman owned since 1990.<span class="tag">confirm with owner</span></p>
+<div style="--i:3" class="in acts"><a class="btn" href="#quote">Book a visit</a><a class="t" href="tel:+14106763536">or call (410) 676-3536</a></div></div><svg class="cut" viewBox="0 0 560 460" role="img" aria-label="Cutaway drawing of a house with a geothermal ground loop in the soil below">
+<rect x="0" y="230" width="560" height="60" fill="#8A6247"/><rect x="0" y="290" width="560" height="80" fill="#6E5140"/><rect x="0" y="370" width="560" height="90" fill="#5B4334"/>
+<path d="M0 230 H560" stroke="#2C5A4C" stroke-width="10"/>
+<path d="M150 120 L260 50 L370 120 V230 H150Z" fill="#fff" stroke="#14231E" stroke-width="4" stroke-linejoin="round"/>
+<path d="M130 126 L260 40 L390 126" fill="none" stroke="#2C5A4C" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="188" y="140" width="46" height="40" rx="3" fill="#F7C98A" stroke="#14231E" stroke-width="3"/><rect x="286" y="140" width="46" height="40" rx="3" fill="#F7C98A" stroke="#14231E" stroke-width="3"/>
+<rect x="400" y="186" width="66" height="44" rx="5" fill="#DDE8E2" stroke="#14231E" stroke-width="3"/><circle cx="433" cy="208" r="14" fill="none" stroke="#14231E" stroke-width="3"/>
+<path class="loop" d="M300 230 V430 H340 V250 H380 V430 H420 V250 H460 V430 H500 V240" fill="none" stroke="#F0A23B" stroke-width="7" stroke-linejoin="round"/>
+</svg></section>
+<section class="ground" id="services"><div class="wrap"><h2>Installation, repair and the visits in between</h2>
+<p style="color:#E4D6CB">A Trane Comfort Specialist that also works with Amana, Rheem and Mitsubishi equipment. Financing is available.</p>
+<ul class="svl"><li><h3>Heating</h3><p>Installation and repair of furnaces and heating systems.</p></li><li><h3>Air conditioning</h3><p>Installation and repair.</p></li><li><h3>Heat pumps</h3><p>Standard and geothermal heat pumps.</p></li><li><h3>Ductless systems</h3><p>Including Mitsubishi ductless.</p></li><li><h3>Indoor air quality</h3><p>Air cleaners, humidifiers and filters.</p></li><li><h3>Maintenance agreements</h3><p>Spring and fall inspections.</p></li></ul><div class="pics" data-photos><figure><img src="https://alliedphillips.com/images/img1.jpg" alt="Service photo from First Response Heating &amp; Air Conditioning's current website" loading="lazy" onerror="var f=this.closest('figure'),g=f.parentNode;f.remove();if(!g.querySelector('img')){var s=g.closest('[data-photos]');if(s)s.remove()}"></figure><figure><img src="https://alliedphillips.com/images/img2.jpg" alt="Service photo from First Response Heating &amp; Air Conditioning's current website" loading="lazy" onerror="var f=this.closest('figure'),g=f.parentNode;f.remove();if(!g.querySelector('img')){var s=g.closest('[data-photos]');if(s)s.remove()}"></figure><figure><img src="https://alliedphillips.com/images/img3.jpg" alt="Service photo from First Response Heating &amp; Air Conditioning's current website" loading="lazy" onerror="var f=this.closest('figure'),g=f.parentNode;f.remove();if(!g.querySelector('img')){var s=g.closest('[data-photos]');if(s)s.remove()}"></figure></div></div></section>
+<section class="sec" id="area"><div class="wrap two"><h2>Towns we cover</h2><p class="towns">Joppa, Bel Air, Towson, Perry Hall, Parkville, Essex, Middle River and Cecil County.</p></div></section>
+<section class="sec qt" id="quote"><div class="wrap two"><div><h2>Book a visit</h2><p>Tell us what's going on, or ask for a spring or fall maintenance visit.</p>
+<a class="big" href="tel:+14106763536">(410) 676-3536</a><p style="margin-top:8px">Second line: <a href="tel:+14103916110">(410) 391-6110</a></p><p style="margin-top:8px"><a href="mailto:sonja@alliedphillips.com">sonja@alliedphillips.com</a></p></div><form class="qf" id="quote-form" novalidate>
+<div class="row2"><label>Your name<input name="name" required autocomplete="name"></label>
 <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label></div>
 <label>Address<input name="address" required autocomplete="street-address"></label>
 <label>What do you need?<select name="service" required><option value="">Choose one</option><option>Repair</option><option>New system quote</option><option>Heat pump</option><option>Geothermal</option><option>Ductless</option><option>Air quality</option><option>Maintenance</option><option>Other</option></select></label>
 <label>Details<textarea name="details" rows="4"></textarea></label>
-<button class="btn btn-p" type="submit">Send request</button>
-<p class="fine">Sends an email to sonja@alliedphillips.com from your mail app.</p>
+<p class="err" role="alert">Add your name, phone, address and the service you need, then send again.</p>
+<button class="btn" type="submit">Send request</button>
+<p class="fine">This opens an email to sonja@alliedphillips.com in your mail app.</p>
 </form></div></section>
 </main>
-<footer class="ft"><div class="wrap"><strong>First Response Heating &amp; Air Conditioning</strong><a href="tel:+14106763536">(410) 676-3536</a><a href="mailto:sonja@alliedphillips.com">sonja@alliedphillips.com</a><span>Concept design by Monis, Vertex</span></div></footer>
-<nav class="mbar" aria-label="Quick contact"><a href="tel:+14106763536">Call now</a><a href="#quote">Get a quote</a></nav>
+<footer class="ft"><div class="wrap ft-in"><strong>First Response Heating &amp; Air Conditioning</strong><a href="tel:+14106763536">(410) 676-3536</a><a href="mailto:sonja@alliedphillips.com">sonja@alliedphillips.com</a><span>Concept design by Monis, Vertex</span></div></footer><nav class="mbar" aria-label="Quick contact"><a href="tel:+14106763536">Call now</a><a href="#quote">Get a quote</a></nav>
 <script>
-(function(){var d=document.documentElement;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('mo');
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('mo-in');io.unobserve(e.target)}})},{threshold:.12});
-document.querySelectorAll('.mo-rv').forEach(function(el){io.observe(el)});
-var so=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('mo-paused',!e.isIntersecting)})});
-document.querySelectorAll('svg.ill').forEach(function(s){so.observe(s)});
-document.querySelectorAll('form.qf').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();if(!f.checkValidity()){f.reportValidity();return}
+(function(){
+var d=document.documentElement,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+d.classList.add(rm?'rm':'mo');
+document.querySelectorAll('form.qf').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();
+if(!f.checkValidity()){f.classList.add('bad');f.reportValidity();return}f.classList.remove('bad');
 var g=function(n){return (f.elements[n]&&f.elements[n].value)||''};
 var b='Name: '+g('name')+'\nPhone: '+g('phone')+'\nAddress: '+g('address')+'\nService: '+g('service')+'\n\n'+g('details');
-location.href='mailto:sonja@alliedphillips.com?subject='+encodeURIComponent('Quote request: '+g('service'))+'&body='+encodeURIComponent(b)})});})();
+location.href='mailto:sonja@alliedphillips.com?subject='+encodeURIComponent('Quote request: '+g('service'))+'&body='+encodeURIComponent(b)})});
+window.__VX&&window.__VX(rm);
+})();
 </script>
 </body>
 </html>

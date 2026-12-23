@@ -7,121 +7,121 @@
 <title>Advanced Heating &amp; Cooling | Owings Mills, MD</title>
 <meta name="description" content="Concept design for Advanced Heating &amp; Cooling. Not the company's official website.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;900&family=IBM+Plex+Sans:wght@400;700&display=swap" rel="stylesheet">
-<style>:root{--bg:#eef2f1;--pan:#ffffff;--ink:#132026;--mu:#3f5159;--acc:#0f6b4f;--ai:#ffffff;--ln:#cdd8d5;--fd:'Archivo',Georgia,serif;--fb:'IBM Plex Sans',system-ui,sans-serif;--dw:900;--r:6px}
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,700&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+html,body{background:var(--bg)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--fb);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit}ul{list-style:none}svg{display:block;max-width:100%;height:auto}
-.notice{background:var(--ink);color:var(--bg);font-size:13px;line-height:1.45;text-align:center;padding:9px 16px}
-.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
-h1,h2,h3{font-family:var(--fd);font-weight:var(--dw);line-height:1.06;letter-spacing:-.015em;text-wrap:balance;overflow-wrap:break-word}
-h1{font-size:clamp(34px,5.4vw,70px)}
-h2{font-size:clamp(28px,3.4vw,44px);margin-bottom:16px}
-h3{font-size:clamp(19px,1.7vw,23px);line-height:1.25;margin-bottom:6px}
-p{max-width:64ch}
-.kick{font:700 14px/1.4 var(--fb);letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin-bottom:16px;display:block}
-.lede{font-size:clamp(18px,1.5vw,20px);color:var(--mu);margin-top:18px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border-radius:var(--r);font:700 16px/1.2 var(--fb);text-decoration:none;border:2px solid transparent;cursor:pointer}
-.btn-p{background:var(--acc);color:var(--ai)}
-.btn-g{border-color:currentColor;color:var(--ink);background:transparent}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.tag{display:inline-block;margin-left:6px;padding:1px 8px;border:1px dashed currentColor;border-radius:99px;font:600 12px/1.6 var(--fb);opacity:.85;white-space:nowrap;vertical-align:middle}
-.sec{padding:clamp(60px,8vw,110px) 0}
-.hd{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--ln)}
-.hd-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
-.logo{font:var(--dw) 21px/1.1 var(--fd);text-decoration:none}
-.hd nav{display:flex;align-items:center;gap:22px}
-.hd nav a:not(.btn){text-decoration:none;font-weight:600;font-size:15px}
-.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:28px}
-.svc li{background:var(--pan);border:1px solid var(--ln);border-radius:var(--r);padding:24px}
-.svc p{color:var(--mu)}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.chips li{padding:7px 15px;border:1px solid var(--ln);border-radius:99px;background:var(--pan);font-size:15px}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{color:var(--ink);font:400 17px/1.6 var(--fb);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+a{color:inherit;text-underline-offset:.2em}ul{list-style:none}img,svg,video{display:block;max-width:100%}
+::selection{background:var(--sel);color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.notice{background:#111;color:#fff;font:400 13px/1.45 var(--fb);text-align:center;padding:9px 16px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+p{max-width:66ch}
+.tag{display:inline-block;margin-left:8px;padding:1px 9px;border:1px dashed currentColor;border-radius:99px;font:500 12px/1.6 var(--fb);letter-spacing:0;text-transform:none;opacity:.85;white-space:nowrap;vertical-align:middle}
 .qf{display:grid;gap:14px}
-.qf label{display:grid;gap:6px;font-weight:700;font-size:15px}
-.qf input,.qf select,.qf textarea{width:100%;font:400 16px/1.4 var(--fb);padding:12px 14px;border:1.5px solid var(--ln);border-radius:calc(var(--r)*.6);background:var(--pan);color:var(--ink)}
-.qf input:focus,.qf select:focus,.qf textarea:focus{outline:3px solid var(--acc);outline-offset:1px}
+.qf label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.qf input,.qf select,.qf textarea{width:100%;font:400 16px/1.4 var(--fb);padding:12px 14px;border:1.5px solid var(--fline);border-radius:var(--fr);background:var(--fbg);color:var(--fink)}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:3px solid var(--focus);outline-offset:1px}
 .qf .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.qf .btn{justify-self:start}
-.fine{font-size:14px;color:var(--mu)}
-.big{font:var(--dw) clamp(24px,3vw,34px)/1.15 var(--fd);text-decoration:none;display:inline-block;margin-top:10px}
-.two{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start}
-.ft{padding:32px 0 40px;border-top:1px solid var(--ln);font-size:15px}
-.ft .wrap{display:flex;flex-wrap:wrap;gap:10px 26px}
-.ft a{text-decoration:none}
+.qf .err{display:none;font-size:14px;font-weight:600;color:var(--errc)}
+.qf.bad .err{display:block}
+.fine{font-size:14px;opacity:.85}
 .mbar{display:none}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:26px}.gal.one{grid-template-columns:minmax(0,640px)}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);border:1px solid var(--ln);background:var(--pan);display:block}.gal-note{margin-top:12px}
-.ill .s-a{stroke:var(--acc)}.ill .s-i{stroke:var(--ink)}.ill .s-m{stroke:var(--mu)}.ill .f-a{fill:var(--acc)}.ill .f-p{fill:var(--pan)}.ill .f-b{fill:var(--bg)}
-.ill .d{stroke-dasharray:100;stroke-dashoffset:100}
-@keyframes k-draw{to{stroke-dashoffset:0}}
-@keyframes k-flick{0%,100%{transform:scale(1,1)}40%{transform:scale(.92,1.1)}70%{transform:scale(1.05,.95)}}
-@keyframes k-spin{to{transform:rotate(360deg)}}
-@keyframes k-flow{0%,100%{opacity:.3}50%{opacity:1}}
-html.mo .ill .d{animation:k-draw 1.2s cubic-bezier(.16,1,.3,1) both}
-html:not(.mo) .ill .d{stroke-dashoffset:0}
-.ill .fl{transform-box:fill-box;transform-origin:center bottom;animation:k-flick 1.3s ease-in-out infinite}
-.ill .spin{transform-box:fill-box;transform-origin:center;animation:k-spin 6s linear infinite}
-.ill .flow{animation:k-flow 2.4s ease-in-out infinite}
-@keyframes mo-rise{from{opacity:0;transform:translateY(18px)}}
-html.mo .mo-hx{animation:mo-rise .8s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--i)*90ms + 150ms)}
-html.mo .mo-rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
-html.mo .mo-rv.mo-in{opacity:1;transform:none}
-svg.mo-paused *{animation-play-state:paused!important}
-:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){
- html.mo .mo-hx{animation:none}html.mo .mo-rv{opacity:1;transform:none;transition:none}
- .ill *{animation:none!important}.ill .d{stroke-dashoffset:0}
-}
-@media (max-width:860px){.two,.hero-split,.side{grid-template-columns:1fr!important}}
+@keyframes rise{from{opacity:0;transform:translateY(24px);filter:blur(8px)}}
+html.mo .in{animation:rise .8s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i)*.12s + .1s)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
 @media (max-width:760px){
- .hd nav a:not(.btn){display:none}
  .qf .row2{grid-template-columns:1fr}
- .mbar{display:grid;grid-template-columns:1fr 1fr;position:sticky;bottom:0;z-index:30;background:var(--bg);border-top:1px solid var(--ln)}
- .mbar a{display:flex;align-items:center;justify-content:center;min-height:56px;font-weight:700;text-decoration:none}
- .mbar a:first-child{background:var(--acc);color:var(--ai)}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;position:sticky;bottom:0;z-index:40;background:var(--bg);border-top:1px solid var(--fline);padding-bottom:env(safe-area-inset-bottom)}
+ .mbar a{display:flex;align-items:center;justify-content:center;min-height:56px;font-weight:700;text-decoration:none;color:var(--ink)}
+ .mbar a:first-child{background:var(--cta);color:var(--ctai)}
 }
-.side{display:grid;grid-template-columns:1.3fr .9fr;gap:40px;align-items:start;padding:clamp(48px,7vw,96px) 0}.side aside{background:var(--pan);border:1px solid var(--ln);border-radius:var(--r);padding:26px;position:sticky;top:90px}.sect{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.sect li{font-size:14px;font-weight:700;padding:6px 12px;background:var(--ink);color:var(--bg);border-radius:4px}</style>
+
+:root{--bg:#E8EAE8;--panel:#FFFFFF;--ink:#1B2226;--mu:#4A565C;--ok:#0B7A55;--warn:#B86E00;--sel:rgba(11,122,85,.25);--focus:#0B7A55;
+--fd:'Archivo',system-ui,sans-serif;--fb:'Hanken Grotesk',system-ui,sans-serif;--fm:'JetBrains Mono',ui-monospace,monospace;--fline:#B8C2C0;--fbg:#fff;--fink:#1B2226;--fr:6px;--errc:#9A3412;--cta:#0B7A55;--ctai:#fff}
+.hero{position:relative;background:#14191C;color:#fff;overflow:hidden;isolation:isolate}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:0;transition:none}
+.hero video.on{opacity:.55}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(20,25,28,.92) 0%,rgba(20,25,28,.6) 55%,rgba(20,25,28,.35) 100%)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0}
+.mark{font:700 21px/1 var(--fd);font-stretch:112%;letter-spacing:-.01em;text-decoration:none}
+.top nav{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:600}.top nav a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;border-radius:6px;background:var(--ok);color:#fff;font:700 16px/1.2 var(--fb);text-decoration:none;border:0;cursor:pointer;transition:transform .15s cubic-bezier(.16,1,.3,1),filter .2s}
+.btn:hover{filter:brightness(1.1)}.btn:active{transform:scale(.97)}
+.hgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:56px 0 96px}
+.hero h1{font:700 clamp(42px,6vw,84px)/.96 var(--fd);font-stretch:108%;letter-spacing:-.035em;text-shadow:0 16px 38px rgba(0,0,0,.32)}
+.hero p{font-size:clamp(18px,1.5vw,20px);color:#D5DCDA;margin-top:22px;max-width:32rem}
+.sect{margin-top:22px;color:#AEBBB7;font-size:15px;max-width:32rem}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.acts .ghost{background:transparent;box-shadow:inset 0 0 0 2px rgba(255,255,255,.6)}
+.bas{background:rgba(255,255,255,.96);color:var(--ink);border-radius:10px;padding:20px 22px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.bas h2{font:700 15px/1.3 var(--fb);display:flex;justify-content:space-between;gap:10px}
+.bas h2 span{font-weight:500;color:var(--mu)}
+.bas table{width:100%;border-collapse:collapse;margin-top:12px;font:500 14px/1.3 var(--fb)}
+.bas td{padding:10px 0;border-top:1px solid #E1E6E4}
+.bas td.r{text-align:right;font:500 14px/1.3 var(--fm);font-variant-numeric:tabular-nums}
+.st{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--ok);margin-right:8px}
+.st.w{background:var(--warn)}
+.bas .cap{font-size:12.5px;color:var(--mu);margin-top:10px}
+.sec{padding:110px 0}
+.sec h2{font:700 clamp(34px,4.2vw,56px)/1 var(--fd);font-stretch:106%;letter-spacing:-.03em;margin-bottom:14px}
+.svt{margin-top:34px;background:var(--panel);border-radius:10px;box-shadow:0 4px 16px rgba(27,34,38,.08)}
+.svt li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px;padding:22px 28px;border-top:1px solid #E1E6E4}
+.svt li:first-child{border-top:0}
+.svt h3{font:700 20px/1.25 var(--fd)}.svt p{color:var(--mu)}
+.side{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.side aside{background:var(--panel);border-radius:10px;padding:28px;box-shadow:0 4px 16px rgba(27,34,38,.08);position:sticky;top:24px}
+.side aside h2{font-size:28px;margin-bottom:6px}
+.side aside .btn{justify-self:start}
+.job{border-radius:10px;overflow:hidden;aspect-ratio:16/10;margin-top:28px;box-shadow:0 4px 16px rgba(27,34,38,.12)}
+.ft{background:#1B2226;color:#fff;padding:30px 0 44px;font-size:15px}.ft-in{display:flex;flex-wrap:wrap;gap:10px 28px}.ft a{text-decoration:none}
+@media (max-width:900px){.hgrid,.side{grid-template-columns:1fr}.svt li{grid-template-columns:1fr;gap:4px}.top nav a:not(.btn){display:none}.side aside{position:static}}
+</style>
 </head>
 <body>
 <div class="notice">Concept design prepared for Advanced Heating &amp; Cooling by Monis, Vertex. This is not the company's official website.</div>
-<header class="hd"><div class="wrap hd-in"><a class="logo" href="#top">Advanced Heating &amp; Cooling</a>
-<nav aria-label="Main"><a href="#services">Services</a><a href="#area">Service area</a><a href="#about">About</a><a class="btn btn-p" href="tel:+14108339445">(410) 833-9445</a></nav></div></header><main id="top"><section class="wrap side"><div><span class="kick mo-hx" style="--i:0">Commercial HVAC, locally owned in Owings Mills</span>
-<h1 class="mo-hx" style="--i:1">HVAC for buildings that can&#x27;t afford a cold Monday.</h1><p class="lede mo-hx" style="--i:1">Design-build, building automation and preventive maintenance for manufacturing, healthcare, office, retail and government buildings around Baltimore.</p><ul class="sect mo-hx" style="--i:2"><li>Manufacturing</li><li>Healthcare</li><li>Retail and office</li><li>Government</li><li>Construction</li><li>Mixed-use</li></ul>
-<div class="mo-hx" style="--i:3;max-width:360px;margin-top:30px"><svg class="ill" viewBox="0 0 320 300" role="img" aria-label="Drawing of a commercial building with rooftop units">
-<rect class="s-i d" x="60" y="110" width="200" height="160" fill="none" stroke-width="5" pathLength="100"/>
-<rect class="s-a d" x="85" y="78" width="60" height="32" fill="none" stroke-width="5" pathLength="100"/>
-<rect class="s-a d" x="175" y="78" width="60" height="32" fill="none" stroke-width="5" pathLength="100"/>
-<g class="s-m" stroke-width="4"><path d="M90 140h30v24H90zM140 140h30v24h-30zM190 140h30v24h-30zM90 190h30v24H90zM140 190h30v24h-30zM190 190h30v24h-30z" fill="none"/></g>
-<path class="s-a flow" d="M100 60 q15-14 30 0 M190 60 q15-14 30 0" stroke-width="4" fill="none" stroke-linecap="round"/>
-</svg></div></div>
-<aside><h2 style="font-size:26px">Request service</h2><p class="fine" style="margin-bottom:16px">Or call <a href="tel:+14108339445">(410) 833-9445</a></p><form class="qf" id="qf-side" novalidate>
-<div class="row2"><label>Name<input name="name" required autocomplete="name"></label>
+<main id="top">
+<section class="hero"><video muted playsinline autoplay loop preload="metadata" aria-hidden="true" src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261022_042705_33276241-8c58-4a03-b4e8-765d6c616afd.mp4"></video>
+<header class="wrap top"><a class="mark" href="#top">Advanced Heating &amp; Cooling</a><nav aria-label="Main"><a href="#services">Services</a><a href="#request">Request service</a><a class="btn" href="tel:+14108339445">(410) 833-9445</a></nav></header>
+<div class="wrap hgrid"><div><h1 class="in" style="--i:1">HVAC for buildings that can't afford a cold Monday.</h1>
+<p class="in" style="--i:2">Design-build, building automation and preventive maintenance from a locally owned Owings Mills company that works only for commercial clients.</p>
+<p class="sect">Working in manufacturing, healthcare, retail and office, government, construction and mixed-use buildings.</p>
+<div style="--i:3" class="in acts"><a class="btn" href="#request">Request service</a><a class="btn ghost" href="tel:+14108339445">Call (410) 833-9445</a></div></div>
+<div class="bas" aria-label="Illustration of a building automation screen with sample readings"><h2>Building overview <span>Sample</span></h2><table><tr><td><span class="st "></span>Main lobby</td><td>Occupied</td><td class="r" data-v="70.5°F">70.5°F</td></tr><tr><td><span class="st "></span>Floor 2 offices</td><td>Occupied</td><td class="r" data-v="71.0°F">71.0°F</td></tr><tr><td><span class="st "></span>Warehouse</td><td>Setback</td><td class="r" data-v="62.0°F">62.0°F</td></tr><tr><td><span class="st w"></span>Rooftop unit 3</td><td>Filter due</td><td class="r" data-v="Service">Service</td></tr></table>
+<p class="cap">Illustration with sample data. Controls like these let you see every zone from one screen.</p></div></div>
+</section>
+<section class="sec" id="services"><div class="wrap"><h2>One team from design to maintenance</h2><p style="color:var(--mu)">Property managers, building maintenance managers and builders use us for installs, controls and maintenance plans that protect your comfort, your equipment and your lease.</p>
+<ul class="svt"><li><h3>Design-build</h3><p>New systems planned and installed by one team.</p></li><li><h3>System replacement</h3><p>Planned replacements that keep buildings running.</p></li><li><h3>Building automation</h3><p>Controls that schedule, monitor and save energy.</p></li><li><h3>Preventive maintenance</h3><p>Plans that protect your comfort, your equipment and your lease.</p></li><li><h3>Repairs</h3><p>Furnaces, boilers and heat pumps.</p></li><li><h3>Indoor air quality and ductwork</h3><p>Ventilation, filtration and duct systems.</p></li></ul></div></section>
+<section class="sec" id="request" style="padding-top:0"><div class="wrap side"><div><h2>Keep the building running</h2><p style="color:var(--mu)">Tell us about the building and what it needs. We serve Owings Mills, Reisterstown and the Baltimore area.<span class="tag">confirm with owner</span></p><div class="job" data-photos><figure><img src="https://cdn.prod.website-files.com/5fc478fc141791804834c192/603c135be815e8a8ba7e6f36_request-quote.jpg" alt="Work photo from Advanced Heating &amp; Cooling's current website" loading="lazy" onerror="var f=this.closest('figure'),g=f.parentNode;f.remove();if(!g.querySelector('img')){var s=g.closest('[data-photos]');if(s)s.remove()}"></figure></div></div>
+<aside><h2>Request service</h2><p class="fine" style="margin-bottom:16px">Or call <a href="tel:+14108339445">(410) 833-9445</a></p><form class="qf" id="quote-form" novalidate>
+<div class="row2"><label>Your name<input name="name" required autocomplete="name"></label>
 <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label></div>
 <label>Address<input name="address" required autocomplete="street-address"></label>
 <label>What do you need?<select name="service" required><option value="">Choose one</option><option>Maintenance plan</option><option>Repair</option><option>System replacement</option><option>Design-build project</option><option>Building automation</option><option>Indoor air quality</option><option>Other</option></select></label>
 <label>Details<textarea name="details" rows="4"></textarea></label>
-<button class="btn btn-p" type="submit">Send request</button>
-<p class="fine">Sends an email to sbassler@advancedhc.com from your mail app.</p>
-</form></aside></section>
-<section class="sec" id="services" style="border-top:1px solid var(--ln)"><div class="wrap"><h2 class="mo-rv">What we do</h2><p class="lede">Maintenance plans for commercial buildings.</p><ul class="svc"><li class="mo-rv"><h3>Design-build</h3><p>New systems planned and installed by one team.</p></li><li class="mo-rv"><h3>System replacement</h3><p>Planned replacements that keep buildings running.</p></li><li class="mo-rv"><h3>Building automation</h3><p>Controls that schedule, monitor and save energy.</p></li><li class="mo-rv"><h3>Preventive maintenance</h3><p>Plans that protect your comfort, your equipment and your lease.</p></li><li class="mo-rv"><h3>Repairs</h3><p>Furnaces, boilers and heat pumps.</p></li><li class="mo-rv"><h3>Indoor air quality and ductwork</h3><p>Ventilation, filtration and duct systems.</p></li></ul></div></section>
-<section class="sec" id="photos" style="border-top:1px solid var(--ln)"><div class="wrap"><h2 class="mo-rv">On the job</h2><div class="gal one"><img src="https://cdn.prod.website-files.com/5fc478fc141791804834c192/603c135be815e8a8ba7e6f36_request-quote.jpg" alt="Photo from Advanced Heating &amp; Cooling's current website" loading="lazy" onerror="var g=this.parentNode;this.remove();if(!g.querySelector('img'))g.closest('section').remove()"></div><p class="fine gal-note">Photos from Advanced Heating &amp; Cooling's current website.</p></div></section>
-<section class="sec" id="area" style="border-top:1px solid var(--ln)"><div class="wrap two"><div><h2 class="mo-rv">Where we work<span class="tag">confirm with owner</span></h2></div><ul class="chips mo-rv"><li>Owings Mills</li><li>Reisterstown</li><li>Baltimore County</li><li>Baltimore City</li></ul></div></section>
-<section class="sec" id="about" style="border-top:1px solid var(--ln)"><div class="wrap two"><h2 class="mo-rv">About Advanced</h2><p class="lede mo-rv">Advanced Heating &amp; Cooling is a locally owned and operated HVAC company dedicated to commercial clients. Property managers, building maintenance managers and builders use it for installs, controls and maintenance plans.</p></div></section>
-
+<p class="err" role="alert">Add your name, phone, address and the service you need, then send again.</p>
+<button class="btn" type="submit">Send request</button>
+<p class="fine">This opens an email to sbassler@advancedhc.com in your mail app.</p>
+</form></aside></div></section>
 </main>
-<footer class="ft"><div class="wrap"><strong>Advanced Heating &amp; Cooling</strong><a href="tel:+14108339445">(410) 833-9445</a><a href="mailto:sbassler@advancedhc.com">sbassler@advancedhc.com</a><span>Concept design by Monis, Vertex</span></div></footer>
-<nav class="mbar" aria-label="Quick contact"><a href="tel:+14108339445">Call now</a><a href="#qf-side">Get a quote</a></nav>
+<footer class="ft"><div class="wrap ft-in"><strong>Advanced Heating &amp; Cooling</strong><a href="tel:+14108339445">(410) 833-9445</a><a href="mailto:sbassler@advancedhc.com">sbassler@advancedhc.com</a><span>Concept design by Monis, Vertex</span></div></footer>
+<script>window.__VX=function(rm){var v=document.querySelector('.hero video');if(!v)return;if(rm){v.removeAttribute('autoplay');v.pause();}
+v.addEventListener('loadeddata',function(){v.classList.add('on')});v.addEventListener('error',function(){v.remove()});
+if(!rm)document.querySelectorAll('.bas td.r').forEach(function(td,i){var t=td.dataset.v,m=/^([0-9.]+)/.exec(t);if(!m)return;var end=+m[1],t0=performance.now()+i*90;
+(function s(n){var x=Math.max(0,Math.min(1,(n-t0)/1200)),e=1-Math.pow(1-x,3);td.textContent=(end-6+6*e).toFixed(1)+'°F';if(x<1)requestAnimationFrame(s)})(t0)})};</script><nav class="mbar" aria-label="Quick contact"><a href="tel:+14108339445">Call now</a><a href="#request">Get a quote</a></nav>
 <script>
-(function(){var d=document.documentElement;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('mo');
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('mo-in');io.unobserve(e.target)}})},{threshold:.12});
-document.querySelectorAll('.mo-rv').forEach(function(el){io.observe(el)});
-var so=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('mo-paused',!e.isIntersecting)})});
-document.querySelectorAll('svg.ill').forEach(function(s){so.observe(s)});
-document.querySelectorAll('form.qf').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();if(!f.checkValidity()){f.reportValidity();return}
+(function(){
+var d=document.documentElement,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+d.classList.add(rm?'rm':'mo');
+document.querySelectorAll('form.qf').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();
+if(!f.checkValidity()){f.classList.add('bad');f.reportValidity();return}f.classList.remove('bad');
 var g=function(n){return (f.elements[n]&&f.elements[n].value)||''};
 var b='Name: '+g('name')+'\nPhone: '+g('phone')+'\nAddress: '+g('address')+'\nService: '+g('service')+'\n\n'+g('details');
-location.href='mailto:sbassler@advancedhc.com?subject='+encodeURIComponent('Quote request: '+g('service'))+'&body='+encodeURIComponent(b)})});})();
+location.href='mailto:sbassler@advancedhc.com?subject='+encodeURIComponent('Quote request: '+g('service'))+'&body='+encodeURIComponent(b)})});
+window.__VX&&window.__VX(rm);
+})();
 </script>
 </body>
 </html>

@@ -7,121 +7,132 @@
 <title>Molinnus Plumbing and Heating | Durham Region, ON</title>
 <meta name="description" content="Concept design for Molinnus Plumbing and Heating. Not the company's official website.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Inter:wght@400;700&display=swap" rel="stylesheet">
-<style>:root{--bg:#13212b;--pan:#1c2f3c;--ink:#f4efe8;--mu:#c9d3da;--acc:#e09a5b;--ai:#1a0f06;--ln:#2f4656;--fd:'Fraunces',Georgia,serif;--fb:'Inter',system-ui,sans-serif;--dw:800;--r:10px}
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+html,body{background:var(--bg)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--fb);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit}ul{list-style:none}svg{display:block;max-width:100%;height:auto}
-.notice{background:var(--ink);color:var(--bg);font-size:13px;line-height:1.45;text-align:center;padding:9px 16px}
-.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
-h1,h2,h3{font-family:var(--fd);font-weight:var(--dw);line-height:1.06;letter-spacing:-.015em;text-wrap:balance;overflow-wrap:break-word}
-h1{font-size:clamp(34px,5.4vw,70px)}
-h2{font-size:clamp(28px,3.4vw,44px);margin-bottom:16px}
-h3{font-size:clamp(19px,1.7vw,23px);line-height:1.25;margin-bottom:6px}
-p{max-width:64ch}
-.kick{font:700 14px/1.4 var(--fb);letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin-bottom:16px;display:block}
-.lede{font-size:clamp(18px,1.5vw,20px);color:var(--mu);margin-top:18px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border-radius:var(--r);font:700 16px/1.2 var(--fb);text-decoration:none;border:2px solid transparent;cursor:pointer}
-.btn-p{background:var(--acc);color:var(--ai)}
-.btn-g{border-color:currentColor;color:var(--ink);background:transparent}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.tag{display:inline-block;margin-left:6px;padding:1px 8px;border:1px dashed currentColor;border-radius:99px;font:600 12px/1.6 var(--fb);opacity:.85;white-space:nowrap;vertical-align:middle}
-.sec{padding:clamp(60px,8vw,110px) 0}
-.hd{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--ln)}
-.hd-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:70px}
-.logo{font:var(--dw) 21px/1.1 var(--fd);text-decoration:none}
-.hd nav{display:flex;align-items:center;gap:22px}
-.hd nav a:not(.btn){text-decoration:none;font-weight:600;font-size:15px}
-.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:28px}
-.svc li{background:var(--pan);border:1px solid var(--ln);border-radius:var(--r);padding:24px}
-.svc p{color:var(--mu)}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.chips li{padding:7px 15px;border:1px solid var(--ln);border-radius:99px;background:var(--pan);font-size:15px}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{color:var(--ink);font:400 17px/1.6 var(--fb);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+a{color:inherit;text-underline-offset:.2em}ul{list-style:none}img,svg,video{display:block;max-width:100%}
+::selection{background:var(--sel);color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.notice{background:#111;color:#fff;font:400 13px/1.45 var(--fb);text-align:center;padding:9px 16px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+p{max-width:66ch}
+.tag{display:inline-block;margin-left:8px;padding:1px 9px;border:1px dashed currentColor;border-radius:99px;font:500 12px/1.6 var(--fb);letter-spacing:0;text-transform:none;opacity:.85;white-space:nowrap;vertical-align:middle}
 .qf{display:grid;gap:14px}
-.qf label{display:grid;gap:6px;font-weight:700;font-size:15px}
-.qf input,.qf select,.qf textarea{width:100%;font:400 16px/1.4 var(--fb);padding:12px 14px;border:1.5px solid var(--ln);border-radius:calc(var(--r)*.6);background:var(--pan);color:var(--ink)}
-.qf input:focus,.qf select:focus,.qf textarea:focus{outline:3px solid var(--acc);outline-offset:1px}
+.qf label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.qf input,.qf select,.qf textarea{width:100%;font:400 16px/1.4 var(--fb);padding:12px 14px;border:1.5px solid var(--fline);border-radius:var(--fr);background:var(--fbg);color:var(--fink)}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:3px solid var(--focus);outline-offset:1px}
 .qf .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.qf .btn{justify-self:start}
-.fine{font-size:14px;color:var(--mu)}
-.big{font:var(--dw) clamp(24px,3vw,34px)/1.15 var(--fd);text-decoration:none;display:inline-block;margin-top:10px}
-.two{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:start}
-.ft{padding:32px 0 40px;border-top:1px solid var(--ln);font-size:15px}
-.ft .wrap{display:flex;flex-wrap:wrap;gap:10px 26px}
-.ft a{text-decoration:none}
+.qf .err{display:none;font-size:14px;font-weight:600;color:var(--errc)}
+.qf.bad .err{display:block}
+.fine{font-size:14px;opacity:.85}
 .mbar{display:none}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:26px}.gal.one{grid-template-columns:minmax(0,640px)}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);border:1px solid var(--ln);background:var(--pan);display:block}.gal-note{margin-top:12px}
-.ill .s-a{stroke:var(--acc)}.ill .s-i{stroke:var(--ink)}.ill .s-m{stroke:var(--mu)}.ill .f-a{fill:var(--acc)}.ill .f-p{fill:var(--pan)}.ill .f-b{fill:var(--bg)}
-.ill .d{stroke-dasharray:100;stroke-dashoffset:100}
-@keyframes k-draw{to{stroke-dashoffset:0}}
-@keyframes k-flick{0%,100%{transform:scale(1,1)}40%{transform:scale(.92,1.1)}70%{transform:scale(1.05,.95)}}
-@keyframes k-spin{to{transform:rotate(360deg)}}
-@keyframes k-flow{0%,100%{opacity:.3}50%{opacity:1}}
-html.mo .ill .d{animation:k-draw 1.2s cubic-bezier(.16,1,.3,1) both}
-html:not(.mo) .ill .d{stroke-dashoffset:0}
-.ill .fl{transform-box:fill-box;transform-origin:center bottom;animation:k-flick 1.3s ease-in-out infinite}
-.ill .spin{transform-box:fill-box;transform-origin:center;animation:k-spin 6s linear infinite}
-.ill .flow{animation:k-flow 2.4s ease-in-out infinite}
-@keyframes mo-rise{from{opacity:0;transform:translateY(18px)}}
-html.mo .mo-hx{animation:mo-rise .8s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--i)*90ms + 150ms)}
-html.mo .mo-rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
-html.mo .mo-rv.mo-in{opacity:1;transform:none}
-svg.mo-paused *{animation-play-state:paused!important}
-:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){
- html.mo .mo-hx{animation:none}html.mo .mo-rv{opacity:1;transform:none;transition:none}
- .ill *{animation:none!important}.ill .d{stroke-dashoffset:0}
-}
-@media (max-width:860px){.two,.hero-split,.side{grid-template-columns:1fr!important}}
+@keyframes rise{from{opacity:0;transform:translateY(24px);filter:blur(8px)}}
+html.mo .in{animation:rise .8s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i)*.12s + .1s)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
 @media (max-width:760px){
- .hd nav a:not(.btn){display:none}
  .qf .row2{grid-template-columns:1fr}
- .mbar{display:grid;grid-template-columns:1fr 1fr;position:sticky;bottom:0;z-index:30;background:var(--bg);border-top:1px solid var(--ln)}
- .mbar a{display:flex;align-items:center;justify-content:center;min-height:56px;font-weight:700;text-decoration:none}
- .mbar a:first-child{background:var(--acc);color:var(--ai)}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;position:sticky;bottom:0;z-index:40;background:var(--bg);border-top:1px solid var(--fline);padding-bottom:env(safe-area-inset-bottom)}
+ .mbar a{display:flex;align-items:center;justify-content:center;min-height:56px;font-weight:700;text-decoration:none;color:var(--ink)}
+ .mbar a:first-child{background:var(--cta);color:var(--ctai)}
 }
-.hero-split{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:clamp(48px,7vw,100px) 0}</style>
+
+:root{--bg:#17402F;--deep:#0E2A1F;--brass:#D9AE55;--steam:#E7EDE9;--ink:#F3F6F4;--mu:#C3D3CA;--sel:rgba(217,174,85,.45);--focus:#D9AE55;
+--fd:'Big Shoulders Display',Impact,sans-serif;--fb:'Public Sans',system-ui,sans-serif;--fline:#5C7E6E;--fbg:#0E2A1F;--fink:#F3F6F4;--fr:4px;--errc:#FFD27A;--cta:#D9AE55;--ctai:#1A1405}
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0}
+.mark{font:800 26px/1 var(--fd);letter-spacing:.01em;text-decoration:none}
+.top nav{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:600}
+.top nav a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 26px;border-radius:4px;background:var(--brass);color:#1A1405;font:700 16px/1.2 var(--fb);text-decoration:none;border:0;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.25);transition:transform .15s cubic-bezier(.16,1,.3,1),filter .2s}
+.btn:hover{filter:brightness(1.07)}.btn:active{transform:scale(.97)}
+.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--mu)}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;padding:40px 0 90px}
+.hero h1{font:800 clamp(52px,8vw,112px)/.9 var(--fd);letter-spacing:-.01em;text-wrap:balance}
+.hero p{font-size:clamp(18px,1.5vw,21px);color:var(--mu);margin-top:26px;max-width:34rem}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.gauge{width:100%;max-width:400px;margin-left:auto}
+.gauge .needle{transform-origin:200px 200px;transform:rotate(-120deg)}
+html.mo .gauge .needle{animation:sweep 2.2s cubic-bezier(.16,1,.3,1) .5s forwards}
+html.rm .gauge .needle,html:not(.mo):not(.rm) .gauge .needle{transform:rotate(38deg)}
+@keyframes sweep{0%{transform:rotate(-120deg)}70%{transform:rotate(46deg)}100%{transform:rotate(38deg)}}
+.sheet{background:var(--steam);color:#10231A;padding:110px 0}
+.sheet h2,.svc h2,.qt h2{font:800 clamp(40px,5vw,68px)/.95 var(--fd);margin-bottom:12px}
+.sheet .lede{color:#3A5246;font-size:18px}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:40px}
+.gal figure{aspect-ratio:3/4;overflow:hidden;border-radius:3px;background:#C9D6CF;box-shadow:0 4px 14px rgba(16,35,26,.16)}
+.gal figure:nth-child(1),.gal figure:nth-child(2){grid-column:span 3;aspect-ratio:4/3}
+.gal{grid-template-columns:repeat(12,1fr)}.gal figure:nth-child(1),.gal figure:nth-child(2){grid-column:span 6}.gal figure:nth-child(n+3){grid-column:span 3}
+.svc{background:var(--deep);padding:110px 0}
+.pipe{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+.pipe li{padding:26px 0 26px 34px;border-top:2px solid #2F5444;position:relative}
+.pipe li::before{content:"";position:absolute;left:0;top:32px;width:14px;height:14px;border:3px solid var(--brass);border-radius:50%}
+.pipe h3{font:700 30px/1.05 var(--fd);letter-spacing:.01em}
+.pipe p{color:var(--mu);margin-top:6px}
+.area{display:grid;grid-template-columns:1fr 1fr;gap:64px;padding:100px 0}
+.area h2{font:800 clamp(40px,5vw,68px)/.95 var(--fd)}
+.area ul{font:700 clamp(28px,3vw,40px)/1.15 var(--fd);color:var(--brass)}
+.area p{color:var(--mu);margin-top:18px}
+.qt{background:var(--steam);color:#10231A;padding:110px 0;--fline:#9DB5A8;--fbg:#fff;--fink:#10231A;--errc:#8A2C0D;--focus:#17402F}
+.qt .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px}
+.qt .big{font:800 clamp(34px,4vw,52px)/1 var(--fd);text-decoration:none;display:block;margin-top:22px;color:#17402F}
+.qt .btn{justify-self:start}
+.ft{background:var(--deep);padding:34px 0 44px;font-size:15px}
+.ft-in{display:flex;flex-wrap:wrap;gap:10px 28px}
+.ft a{text-decoration:none}
+@media (max-width:900px){.hero,.area,.qt .wrap,.pipe{grid-template-columns:1fr}.gauge{max-width:280px;margin:0}.gal{grid-template-columns:repeat(2,1fr)}.gal figure,.gal figure:nth-child(n){grid-column:span 1;aspect-ratio:1}.top nav a:not(.btn){display:none}}
+</style>
 </head>
 <body>
 <div class="notice">Concept design prepared for Molinnus Plumbing and Heating by Monis, Vertex. This is not the company's official website.</div>
-<header class="hd"><div class="wrap hd-in"><a class="logo" href="#top">Molinnus Plumbing and Heating</a>
-<nav aria-label="Main"><a href="#services">Services</a><a href="#area">Service area</a><a href="#about">About</a><a class="btn btn-p" href="tel:+19058311539">(905) 831-1539</a></nav></div></header><main id="top"><section class="wrap hero-split"><div><span class="kick mo-hx" style="--i:0">Family owned and operated for over 20 years</span>
-<h1 class="mo-hx" style="--i:1">Steam, hot water and commercial plumbing, from one family firm.</h1><p class="lede mo-hx" style="--i:1">Boilers, hydronic heat and building plumbing for Durham, the GTA, Peterborough and the Kawarthas, with 24-hour emergency service.</p><div class="btns mo-hx" style="--i:2"><a class="btn btn-p" href="tel:+19058311539">Call (905) 831-1539</a><a class="btn btn-g" href="#quote">Request a quote</a></div></div><div class="mo-hx" style="--i:3"><svg class="ill" viewBox="0 0 320 300" role="img" aria-label="Drawing of a boiler with pipes">
-<rect class="f-p s-a d" x="90" y="60" width="140" height="200" rx="14" fill="none" stroke-width="5" pathLength="100"/>
-<circle class="s-a d" cx="160" cy="130" r="34" fill="none" stroke-width="5" pathLength="100"/>
-<path class="s-a d" d="M160 130 L182 112" stroke-width="5" pathLength="100" fill="none"/>
-<path class="s-i d" d="M30 90 H90 M230 90 H300 M30 220 H90 M230 220 H300" stroke-width="8" pathLength="100" fill="none" stroke-linecap="round"/>
-<rect class="f-a" x="128" y="200" width="64" height="30" rx="6"/>
-<path class="f-b fl" d="M148 226 q12-22 12-30 q0 8 12 30 z"/>
-</svg></div></section>
-<section class="sec" id="services" style="border-top:1px solid var(--ln)"><div class="wrap"><h2 class="mo-rv">What we do</h2><p class="lede">24-hour emergency service.</p><ul class="svc"><li class="mo-rv"><h3>Commercial plumbing</h3><p>Service and installation, backflow testing, building re-piping and water main replacement.</p></li><li class="mo-rv"><h3>High-rise hot water</h3><p>Domestic hot water distribution for multi-storey buildings.</p></li><li class="mo-rv"><h3>Hydronic heating</h3><p>Installation and service of hot water heating systems.</p></li><li class="mo-rv"><h3>Steam boilers</h3><p>Steam systems including Fulton boilers and TSSA-approved high-pressure installations.</p></li><li class="mo-rv"><h3>Pumps, steam and gas fitting</h3><p>Hot water and steam boilers, pumps, steam fitting and gas fitting.</p></li><li class="mo-rv"><h3>Mechanical consulting</h3><p>Paid troubleshooting, second opinions and system design.</p></li></ul></div></section>
-<section class="sec" id="photos" style="border-top:1px solid var(--ln)"><div class="wrap"><h2 class="mo-rv">Recent projects</h2><div class="gal"><img src="https://img1.wsimg.com/isteam/ip/a0613e37-e380-40d0-b5b2-eca54d1fe444/PicsArt_12-12-02.09.29.jpg/:/rs=w:600,h:450,cg:true,m/cr=w:600,h:450,a:cc" alt="Photo from Molinnus Plumbing and Heating's current website" loading="lazy" onerror="var g=this.parentNode;this.remove();if(!g.querySelector('img'))g.closest('section').remove()"><img src="https://img1.wsimg.com/isteam/ip/a0613e37-e380-40d0-b5b2-eca54d1fe444/PicsArt_01-07-07.21.15.jpg/:/rs=w:600,h:450,cg:true,m/cr=w:600,h:450,a:cc" alt="Photo from Molinnus Plumbing and Heating's current website" loading="lazy" onerror="var g=this.parentNode;this.remove();if(!g.querySelector('img'))g.closest('section').remove()"><img src="https://img1.wsimg.com/isteam/ip/a0613e37-e380-40d0-b5b2-eca54d1fe444/PicsArt_01-07-07.37.30.jpg/:/rs=w:600,h:450,cg:true,m/cr=w:600,h:450,a:cc" alt="Photo from Molinnus Plumbing and Heating's current website" loading="lazy" onerror="var g=this.parentNode;this.remove();if(!g.querySelector('img'))g.closest('section').remove()"><img src="https://img1.wsimg.com/isteam/ip/a0613e37-e380-40d0-b5b2-eca54d1fe444/PicsArt_01-08-01.10.29.jpg/:/rs=w:600,h:450,cg:true,m/cr=w:600,h:450,a:cc" alt="Photo from Molinnus Plumbing and Heating's current website" loading="lazy" onerror="var g=this.parentNode;this.remove();if(!g.querySelector('img'))g.closest('section').remove()"><img src="https://img1.wsimg.com/isteam/ip/a0613e37-e380-40d0-b5b2-eca54d1fe444/PicsArt_01-08-02.02.12.jpg/:/rs=w:600,h:450,cg:true,m/cr=w:600,h:450,a:cc" alt="Photo from Molinnus Plumbing and Heating's current website" loading="lazy" onerror="var g=this.parentNode;this.remove();if(!g.querySelector('img'))g.closest('section').remove()"><img src="https://img1.wsimg.com/isteam/ip/a0613e37-e380-40d0-b5b2-eca54d1fe444/PicsArt_01-08-03.27.55.jpg/:/rs=w:600,h:450,cg:true,m/cr=w:600,h:450,a:cc" alt="Photo from Molinnus Plumbing and Heating's current website" loading="lazy" onerror="var g=this.parentNode;this.remove();if(!g.querySelector('img'))g.closest('section').remove()"></div><p class="fine gal-note">Photos from Molinnus Plumbing and Heating's current website.</p></div></section>
-<section class="sec" id="area" style="border-top:1px solid var(--ln)"><div class="wrap two"><div><h2 class="mo-rv">Where we work</h2></div><ul class="chips mo-rv"><li>Durham Region</li><li>Greater Toronto Area</li><li>Peterborough</li><li>The Kawarthas</li></ul></div></section>
-<section class="sec" id="about" style="border-top:1px solid var(--ln)"><div class="wrap two"><h2 class="mo-rv">About Molinnus</h2><p class="lede mo-rv">Molinnus Plumbing and Heating has been family owned and operated for over 20 years. The work is mostly the heavy side of the trade: steam and hot water boilers, hydronic heat and the plumbing that keeps commercial and high-rise buildings running.</p></div></section>
-<section class="sec" id="quote" style="border-top:1px solid var(--ln)"><div class="wrap two"><div><h2>Get a quote</h2>
-<p class="lede">Tell us what's going on and we'll get back to you.</p><a class="big" href="tel:+19058311539">(905) 831-1539</a><p style="margin-top:8px"><a href="mailto:G.Molinnus@rogers.com">G.Molinnus@rogers.com</a></p></div><form class="qf" id="qf" novalidate>
-<div class="row2"><label>Name<input name="name" required autocomplete="name"></label>
+<header class="wrap top"><a class="mark" href="#top">Molinnus Plumbing and Heating</a>
+<nav aria-label="Main"><a href="#work">Projects</a><a href="#services">Services</a><a href="#area">Service area</a><a class="btn" href="tel:+19058311539">(905) 831-1539</a></nav></header>
+<main id="top">
+<section class="wrap hero"><div><h1 class="in" style="--i:1">Steam, hot water and the pipes between.</h1>
+<p class="in" style="--i:2">Boilers, hydronic heat and commercial plumbing for Durham, the GTA, Peterborough and the Kawarthas. Family owned for over 20 years, with emergency service around the clock.</p>
+<div style="--i:3" class="in acts"><a class="btn" href="tel:+19058311539">Call 24/7: (905) 831-1539</a><a class="btn ghost" href="#quote">Request a quote</a></div></div>
+<svg class="gauge" viewBox="0 0 400 400" role="img" aria-label="Drawing of a boiler pressure gauge">
+<circle cx="200" cy="200" r="182" fill="#0E2A1F" stroke="#D9AE55" stroke-width="14"/>
+<circle cx="200" cy="200" r="160" fill="#E7EDE9"/>
+<g stroke="#17402F" stroke-width="4" stroke-linecap="round">
+<path d="M200 200m-139.4 80.5l13.9-8"/><path d="M200 200m-151.2 52l15.1-5.2"/><path d="M200 200m-158.8 20l15.9-2"/><path d="M200 200m-158.8-20l15.9 2"/><path d="M200 200m-151.2-52l15.1 5.2"/><path d="M200 200m-137.4-82.5l13.7 8.2"/><path d="M200 200m-113.1-113.1l11.3 11.3"/><path d="M200 200m-80-138.6l8 13.9"/><path d="M200 200m-41.4-154.5l4.1 15.5"/><path d="M200 200m0-160v16"/><path d="M200 200m41.4-154.5l-4.1 15.5"/><path d="M200 200m80-138.6l-8 13.9"/><path d="M200 200m113.1-113.1l-11.3 11.3"/><path d="M200 200m137.4-82.5l-13.7 8.2"/><path d="M200 200m151.2-52l-15.1 5.2"/><path d="M200 200m158.8-20l-15.9 2"/><path d="M200 200m158.8 20l-15.9-2"/><path d="M200 200m151.2 52l-15.1-5.2"/><path d="M200 200m139.4 80.5l-13.9-8"/>
+</g>
+<path d="M95 300 A 140 140 0 0 1 60 200" fill="none" stroke="#2E7D57" stroke-width="10"/>
+<path d="M305 115 A 140 140 0 0 1 340 200" fill="none" stroke="#C0442B" stroke-width="10"/>
+<text x="200" y="300" text-anchor="middle" font-family="Big Shoulders Display,Impact,sans-serif" font-weight="800" font-size="30" fill="#17402F">STEAM</text>
+<g class="needle"><path d="M200 200 L200 62" stroke="#0E2A1F" stroke-width="7" stroke-linecap="round"/><path d="M200 200 L200 236" stroke="#0E2A1F" stroke-width="11" stroke-linecap="round"/></g>
+<circle cx="200" cy="200" r="18" fill="#D9AE55" stroke="#0E2A1F" stroke-width="4"/>
+</svg></section>
+<section class="sheet" id="work" data-photos><div class="wrap"><h2>Recent projects</h2><p class="lede">Boiler rooms, mechanical rooms and pipe runs, photographed by the crew.</p>
+<div class="gal"><figure><img src="https://img1.wsimg.com/isteam/ip/a0613e37-e380-40d0-b5b2-eca54d1fe444/PicsArt_12-12-02.09.29.jpg/:/rs=w:600,h:450,cg:true,m/cr=w:600,h:450,a:cc" alt="Project photo from Molinnus Plumbing and Heating's current website" loading="lazy" onerror="var f=this.closest('figure'),g=f.parentNode;f.remove();if(!g.querySelector('img')){var s=g.closest('[data-photos]');if(s)s.remove()}"></figure><figure><img src="https://img1.wsimg.com/isteam/ip/a0613e37-e380-40d0-b5b2-eca54d1fe444/PicsArt_01-07-07.21.15.jpg/:/rs=w:600,h:450,cg:true,m/cr=w:600,h:450,a:cc" alt="Project photo from Molinnus Plumbing and Heating's current website" loading="lazy" onerror="var f=this.closest('figure'),g=f.parentNode;f.remove();if(!g.querySelector('img')){var s=g.closest('[data-photos]');if(s)s.remove()}"></figure><figure><img src="https://img1.wsimg.com/isteam/ip/a0613e37-e380-40d0-b5b2-eca54d1fe444/PicsArt_01-07-07.37.30.jpg/:/rs=w:600,h:450,cg:true,m/cr=w:600,h:450,a:cc" alt="Project photo from Molinnus Plumbing and Heating's current website" loading="lazy" onerror="var f=this.closest('figure'),g=f.parentNode;f.remove();if(!g.querySelector('img')){var s=g.closest('[data-photos]');if(s)s.remove()}"></figure><figure><img src="https://img1.wsimg.com/isteam/ip/a0613e37-e380-40d0-b5b2-eca54d1fe444/PicsArt_01-08-01.10.29.jpg/:/rs=w:600,h:450,cg:true,m/cr=w:600,h:450,a:cc" alt="Project photo from Molinnus Plumbing and Heating's current website" loading="lazy" onerror="var f=this.closest('figure'),g=f.parentNode;f.remove();if(!g.querySelector('img')){var s=g.closest('[data-photos]');if(s)s.remove()}"></figure><figure><img src="https://img1.wsimg.com/isteam/ip/a0613e37-e380-40d0-b5b2-eca54d1fe444/PicsArt_01-08-02.02.12.jpg/:/rs=w:600,h:450,cg:true,m/cr=w:600,h:450,a:cc" alt="Project photo from Molinnus Plumbing and Heating's current website" loading="lazy" onerror="var f=this.closest('figure'),g=f.parentNode;f.remove();if(!g.querySelector('img')){var s=g.closest('[data-photos]');if(s)s.remove()}"></figure><figure><img src="https://img1.wsimg.com/isteam/ip/a0613e37-e380-40d0-b5b2-eca54d1fe444/PicsArt_01-08-03.27.55.jpg/:/rs=w:600,h:450,cg:true,m/cr=w:600,h:450,a:cc" alt="Project photo from Molinnus Plumbing and Heating's current website" loading="lazy" onerror="var f=this.closest('figure'),g=f.parentNode;f.remove();if(!g.querySelector('img')){var s=g.closest('[data-photos]');if(s)s.remove()}"></figure></div></div></section>
+<section class="svc" id="services"><div class="wrap"><h2>What we do</h2><ul class="pipe"><li><h3>Commercial plumbing</h3><p>Service and installation, backflow testing, building re-piping and water main replacement.</p></li><li><h3>High-rise hot water</h3><p>Domestic hot water distribution for multi-storey buildings.</p></li><li><h3>Hydronic heating</h3><p>Installation and service of hot water heating systems.</p></li><li><h3>Steam boilers</h3><p>Steam systems including Fulton boilers and TSSA-approved high-pressure installations.</p></li><li><h3>Pumps, steam and gas fitting</h3><p>Hot water and steam boilers, pumps, steam fitting and gas fitting.</p></li><li><h3>Mechanical consulting</h3><p>Paid troubleshooting, second opinions and system design.</p></li></ul></div></section>
+<section class="wrap area" id="area"><div><h2>Where we work</h2><p>Molinnus Plumbing and Heating has been family owned and operated for over 20 years. The work is mostly the heavy side of the trade: steam and hot water boilers, hydronic heat and the plumbing that keeps commercial and high-rise buildings running.</p></div><ul><li>Durham Region</li><li>Greater Toronto Area</li><li>Peterborough</li><li>The Kawarthas</li></ul></section>
+<section class="qt" id="quote"><div class="wrap"><div><h2>Get a quote</h2><p>For a no-heat or burst-pipe emergency, call. For everything else, send the details and we'll get back to you.</p>
+<a class="big" href="tel:+19058311539">(905) 831-1539</a><p style="margin-top:8px"><a href="mailto:G.Molinnus@rogers.com">G.Molinnus@rogers.com</a></p></div>
+<form class="qf" id="quote-form" novalidate>
+<div class="row2"><label>Your name<input name="name" required autocomplete="name"></label>
 <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label></div>
 <label>Address<input name="address" required autocomplete="street-address"></label>
 <label>What do you need?<select name="service" required><option value="">Choose one</option><option>Emergency service</option><option>Boiler or steam system</option><option>Hydronic heating</option><option>Commercial plumbing</option><option>Backflow testing</option><option>Consultation</option><option>Other</option></select></label>
 <label>Details<textarea name="details" rows="4"></textarea></label>
-<button class="btn btn-p" type="submit">Send request</button>
-<p class="fine">Sends an email to G.Molinnus@rogers.com from your mail app.</p>
+<p class="err" role="alert">Add your name, phone, address and the service you need, then send again.</p>
+<button class="btn" type="submit">Send request</button>
+<p class="fine">This opens an email to G.Molinnus@rogers.com in your mail app.</p>
 </form></div></section>
 </main>
-<footer class="ft"><div class="wrap"><strong>Molinnus Plumbing and Heating</strong><a href="tel:+19058311539">(905) 831-1539</a><a href="mailto:G.Molinnus@rogers.com">G.Molinnus@rogers.com</a><span>Concept design by Monis, Vertex</span></div></footer>
-<nav class="mbar" aria-label="Quick contact"><a href="tel:+19058311539">Call now</a><a href="#quote">Get a quote</a></nav>
+<footer class="ft"><div class="wrap ft-in"><strong>Molinnus Plumbing and Heating</strong><a href="tel:+19058311539">(905) 831-1539</a><a href="mailto:G.Molinnus@rogers.com">G.Molinnus@rogers.com</a><span>Concept design by Monis, Vertex</span></div></footer><nav class="mbar" aria-label="Quick contact"><a href="tel:+19058311539">Call 24/7</a><a href="#quote">Get a quote</a></nav>
 <script>
-(function(){var d=document.documentElement;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('mo');
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('mo-in');io.unobserve(e.target)}})},{threshold:.12});
-document.querySelectorAll('.mo-rv').forEach(function(el){io.observe(el)});
-var so=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('mo-paused',!e.isIntersecting)})});
-document.querySelectorAll('svg.ill').forEach(function(s){so.observe(s)});
-document.querySelectorAll('form.qf').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();if(!f.checkValidity()){f.reportValidity();return}
+(function(){
+var d=document.documentElement,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+d.classList.add(rm?'rm':'mo');
+document.querySelectorAll('form.qf').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();
+if(!f.checkValidity()){f.classList.add('bad');f.reportValidity();return}f.classList.remove('bad');
 var g=function(n){return (f.elements[n]&&f.elements[n].value)||''};
 var b='Name: '+g('name')+'\nPhone: '+g('phone')+'\nAddress: '+g('address')+'\nService: '+g('service')+'\n\n'+g('details');
-location.href='mailto:G.Molinnus@rogers.com?subject='+encodeURIComponent('Quote request: '+g('service'))+'&body='+encodeURIComponent(b)})});})();
+location.href='mailto:G.Molinnus@rogers.com?subject='+encodeURIComponent('Quote request: '+g('service'))+'&body='+encodeURIComponent(b)})});
+window.__VX&&window.__VX(rm);
+})();
 </script>
 </body>
 </html>
