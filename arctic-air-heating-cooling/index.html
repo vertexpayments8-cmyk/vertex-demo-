@@ -32,6 +32,7 @@ p{max-width:66ch}
 @keyframes rise{from{opacity:0;transform:translateY(24px);filter:blur(8px)}}
 html.mo .in{animation:rise .8s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i)*.12s + .1s)}
 .gal img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:560px){header a.btn,header a.pill{display:none}}
 @media (max-width:760px){
  .qf .row2{grid-template-columns:1fr}
  .mbar{display:grid;grid-template-columns:1fr 1fr;position:sticky;bottom:0;z-index:40;background:#fff;border-top:1px solid rgba(0,0,0,.12);padding-bottom:env(safe-area-inset-bottom)}
