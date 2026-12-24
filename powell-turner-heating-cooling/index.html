@@ -59,7 +59,8 @@ h2{font:var(--hw,700) clamp(34px,4.4vw,58px)/1.02 var(--fd);letter-spacing:var(-
 .svc-cols li{break-inside:avoid;padding:16px 0 18px;border-top:1px solid var(--line)}
 .svc-cols h3{font:var(--hw,700) 22px/1.2 var(--fd);margin-bottom:4px}
 .svc-dl{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:34px 44px}
-.svc-dl h3{font:var(--hw,700) 22px/1.2 var(--fd);margin-bottom:6px;padding-left:14px;border-left:4px solid var(--acc)}
+.svc-dl>div{border-top:2px solid var(--acc);padding-top:14px}
+.svc-dl h3{font:var(--hw,700) 22px/1.2 var(--fd);margin-bottom:6px}
 .towns{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:22px}
 .towns li{padding:6px 14px;border:1.5px solid var(--line);border-radius:99px;font-size:15px;font-weight:600}
 .split{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:start}
@@ -76,11 +77,12 @@ h2{font:var(--hw,700) clamp(34px,4.4vw,58px)/1.02 var(--fd);letter-spacing:var(-
 :root{--bg:#1F2A36;--ink:#F2F5F8;--mu:#B7C3CF;--acc:#F28C28;--acci:#1A1006;--panel:#283646;--line:#3C4D60;--sel:rgba(242,140,40,.4);--focus:#F6A85C;
 --fd:'Saira Condensed',Arial Narrow,sans-serif;--fb:'Mulish',system-ui,sans-serif;--hw:800;--mw:800;--fline:#5C7088;--fbg:#fff;--fink:#1F2A36;--fr:3px;--errc:#FFB570;--cta:#F28C28;--ctai:#1A1006;--r:3px}
 .hero{padding:50px 0 0}
-.hero h1{font:800 clamp(56px,9vw,136px)/.86 var(--fd);text-transform:uppercase;letter-spacing:-.01em;max-width:12ch}
+.hero h1{font:800 clamp(56px,9vw,96px)/.86 var(--fd);text-transform:uppercase;letter-spacing:-.01em;max-width:12ch}
 .hero p{margin-top:26px;color:var(--mu);font-size:clamp(18px,1.6vw,21px);max-width:34rem}
 .runway{display:block;width:100%;height:auto;margin-top:56px}
 .runway circle{opacity:.18}
-html.mo .runway circle{animation:lamp 2.4s linear infinite;animation-delay:calc(var(--n)*.12s)}
+html.mo .runway circle{animation:lamp 2.4s linear 2;animation-delay:calc(var(--n)*.12s)}
+html.mo .runway circle{opacity:.9}
 html.rm .runway circle{opacity:.9}
 @keyframes lamp{0%,100%{opacity:.18}8%{opacity:1}30%{opacity:.18}}
 .owner{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;margin-top:34px;padding:26px;background:var(--panel);border-radius:3px}
