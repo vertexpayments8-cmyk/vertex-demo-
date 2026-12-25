@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Quality Air &amp; Heating | Gaithersburg, MD</title>
+<meta name="description" content="Concept design for Quality Air &amp; Heating. Not the company's official website.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@600;700&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+html,body{background:var(--bg)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{color:var(--ink);font:400 17px/1.6 var(--fb);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+a{color:inherit;text-underline-offset:.2em}ul{list-style:none}img,svg,video{display:block;max-width:100%}
+::selection{background:var(--sel);color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.notice{background:#111;color:#fff;font:400 13px/1.45 var(--fb);text-align:center;padding:9px 16px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+p{max-width:66ch}
+.tag{display:inline-block;margin-left:8px;padding:1px 9px;border:1px dashed currentColor;border-radius:99px;font:500 12px/1.6 var(--fb);letter-spacing:0;text-transform:none;opacity:.85;white-space:nowrap;vertical-align:middle}
+.qf{display:grid;gap:14px}
+.qf label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.qf input,.qf select,.qf textarea{width:100%;font:400 16px/1.4 var(--fb);padding:12px 14px;border:1.5px solid var(--fline);border-radius:var(--fr);background:var(--fbg);color:var(--fink)}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:3px solid var(--focus);outline-offset:1px}
+.qf .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.qf .err{display:none;font-size:14px;font-weight:600;color:var(--errc)}
+.qf.bad .err{display:block}
+.fine{font-size:14px;opacity:.85}
+.mbar{display:none}
+@keyframes rise{from{opacity:0;transform:translateY(24px);filter:blur(8px)}}
+html.mo .in{animation:rise .8s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i)*.12s + .1s)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:560px){header a.btn,header a.pill{display:none}}
+@media (max-width:760px){
+ .qf .row2{grid-template-columns:1fr}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;position:sticky;bottom:0;z-index:40;background:#fff;border-top:1px solid rgba(0,0,0,.12);padding-bottom:env(safe-area-inset-bottom)}
+ .mbar a{display:flex;align-items:center;justify-content:center;min-height:56px;font-weight:700;text-decoration:none;color:#14191C}
+ .mbar a:first-child{background:var(--cta);color:var(--ctai)}
+}
+
+.top{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 0}
+.mark{font:var(--mw,700) 21px/1.1 var(--fd);text-decoration:none;letter-spacing:var(--mls,0)}
+.top nav{display:flex;gap:24px;align-items:center;font-size:15px;font-weight:600}
+.top nav a:not(.btn){text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border-radius:var(--r,6px);background:var(--acc);color:var(--acci);font:700 16px/1.2 var(--fb);text-decoration:none;border:0;cursor:pointer;transition:transform .15s cubic-bezier(.16,1,.3,1),filter .2s}
+.btn:hover{filter:brightness(1.06)}.btn:active{transform:scale(.97)}
+.btn.alt{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+h2{font:var(--hw,700) clamp(34px,4.4vw,58px)/1.02 var(--fd);letter-spacing:var(--hls,-.01em);margin-bottom:14px;text-wrap:balance}
+.sec{padding:96px 0}
+.lede{font-size:clamp(18px,1.5vw,20px)}
+.mu{color:var(--mu)}
+.svc-rows{margin-top:28px;border-top:2px solid var(--line)}
+.svc-rows li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.svc-rows h3{font:var(--hw,700) 24px/1.15 var(--fd)}
+.svc-cols{margin-top:30px;columns:2 320px;column-gap:56px}
+.svc-cols li{break-inside:avoid;padding:16px 0 18px;border-top:1px solid var(--line)}
+.svc-cols h3{font:var(--hw,700) 22px/1.2 var(--fd);margin-bottom:4px}
+.svc-dl{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:34px 44px}
+.svc-dl>div{border-top:2px solid var(--acc);padding-top:14px}
+.svc-dl h3{font:var(--hw,700) 22px/1.2 var(--fd);margin-bottom:6px}
+.towns{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:22px}
+.towns li{padding:6px 14px;border:1.5px solid var(--line);border-radius:99px;font-size:15px;font-weight:600}
+.split{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:start}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:28px}
+.gal figure{aspect-ratio:4/3;overflow:hidden;border-radius:var(--r,6px);background:var(--panel)}
+.gal figcaption{font-size:14px}
+.qt .big{font:var(--hw,700) clamp(30px,3.6vw,46px)/1.05 var(--fd);display:block;margin-top:18px;text-decoration:none}
+.qt address{font-style:normal;margin-top:14px}
+.ft{padding:30px 0 44px;font-size:15px;border-top:1px solid var(--line)}
+.ft-in{display:flex;flex-wrap:wrap;gap:10px 28px}.ft a{text-decoration:none}
+@media (max-width:860px){.split,.svc-rows li{grid-template-columns:1fr}.svc-rows li{gap:4px}.top nav a:not(.btn){display:none}.sec{padding:72px 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+:root{--bg:#FFFFFF;--ink:#14205C;--mu:#4B567F;--acc:#1E2DB8;--acci:#fff;--panel:#EEF0FB;--line:#D9DCF0;--sel:#1E2DB855;--focus:#1E2DB8;
+--fd:'Archivo Narrow',Arial Narrow,sans-serif;--fb:'Figtree',system-ui,sans-serif;--hw:700;--mw:700;--hls:-.01em;--fline:#D9DCF0;--fbg:#fff;--fink:#1a1a1a;--fr:6px;--errc:#1E2DB8;--cta:#1E2DB8;--ctai:#fff;--r:6px}.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:40px 0 96px}
+.hero h1{font:var(--hw) clamp(46px,6.6vw,92px)/.97 var(--fd);letter-spacing:var(--hls);text-wrap:balance}
+.hero p{margin-top:22px;color:var(--mu);font-size:clamp(18px,1.6vw,21px);max-width:34rem}
+.sig svg{width:100%;height:auto;display:block}
+.wk .bar{transform-origin:0 50%}
+html.mo .wk .bar{animation:gr .8s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--n)*.09s + .3s)}
+@keyframes gr{from{transform:scaleX(0)}}
+.wk text{font:600 16px var(--fb);fill:#14205C}
+.bl{background:#14205C;color:#fff;--line:#2D3A7A;--mu:#C3C9EC}@media (max-width:860px){.hero{grid-template-columns:1fr!important}.sig{max-width:320px}}</style>
+</head>
+<body>
+<div class="notice">Concept design prepared for Quality Air &amp; Heating by Monis, Vertex. This is not the company's official website.</div>
+<main id="top" class="wrap"><header class="top"><a class="mark" href="#top">Quality Air &amp; Heating</a><nav><a href="#services">Services</a><a href="#area">Area</a><a class="btn" href="tel:+13012088896">(301) 208-8896</a></nav></header>
+<section class="hero"><div><h1 class="in" style="--i:1">Heating, cooling, plumbing and the handyman list. Saturdays too.</h1><p class="in" style="--i:2">One Gaithersburg team for Frederick and Montgomery Counties. Weekdays 7:30 to 5, Saturdays 7:30 to 3, and Sunday emergencies.</p><div style="--i:3" class="in acts"><a class="btn" href="tel:+13012088896">Call (301) 208-8896</a><a class="btn alt" href="#quote">Get a free estimate</a></div></div><div class="sig"><svg class="wk" viewBox="0 0 320 330" role="img" aria-label="Opening hours: weekdays 7:30 to 5, Saturday 7:30 to 3, Sunday emergencies only"><text x="0" y="40">Mon</text><rect class="bar" style="--n:0" x="56" y="20" width="250" height="28" rx="4" fill="#1E2DB8"/><text x="0" y="84">Tue</text><rect class="bar" style="--n:1" x="56" y="64" width="250" height="28" rx="4" fill="#1E2DB8"/><text x="0" y="128">Wed</text><rect class="bar" style="--n:2" x="56" y="108" width="250" height="28" rx="4" fill="#1E2DB8"/><text x="0" y="172">Thu</text><rect class="bar" style="--n:3" x="56" y="152" width="250" height="28" rx="4" fill="#1E2DB8"/><text x="0" y="216">Fri</text><rect class="bar" style="--n:4" x="56" y="196" width="250" height="28" rx="4" fill="#1E2DB8"/><text x="0" y="260">Sat</text><rect class="bar" style="--n:5" x="56" y="240" width="150" height="28" rx="4" fill="#1E2DB8"/><text x="0" y="304">Sun</text><rect class="bar" style="--n:6" x="56" y="284" width="250" height="28" rx="4" fill="none" stroke="#D3242C" stroke-width="2" stroke-dasharray="6 5"/><text x="66" y="304" style="fill:#B31B22">Emergencies only</text></svg></div></section></main>
+
+<section class="sec bl" id="services"><div class="wrap"><h2>Five kinds of help, one number</h2><ul class="svc-rows"><li><h3>Heating</h3><p>Furnaces, heat pumps and repairs.</p></li><li><h3>Cooling</h3><p>AC repair and new systems.</p></li><li><h3>Air quality</h3><p>Cleaner, healthier air at home.</p></li><li><h3>Plumbing</h3><p>Water heaters, gas lines and repairs.</p></li><li><h3>Handyman</h3><p>The jobs around the house that pile up.</p></li></ul></div></section>
+
+<section class="sec" id="area"><div class="wrap split"><div><h2>Frederick and Montgomery Counties</h2><p class="lede mu">Based in Gaithersburg.</p></div><ul class="towns"><li>Gaithersburg</li><li>Frederick County</li><li>Montgomery County</li></ul><p style="margin-top:14px">Full list of towns<span class="tag">confirm with owner</span></p></div></section>
+<section class="sec qt" id="quote"><div class="wrap split"><div><h2>Get a free estimate</h2><p class="lede">Call, or send the details and we&#x27;ll get back to you.</p>
+<a class="big" href="tel:+13012088896">(301) 208-8896</a><address>18910 Premiere Court, Gaithersburg, MD 20879</address><p style="margin-top:10px"><a href="mailto:qualityair@qualityairandheating.com">qualityair@qualityairandheating.com</a></p></div><form class="qf" id="quote-form" novalidate>
+<div class="row2"><label>Your name<input name="name" required autocomplete="name"></label>
+<label>Phone<input name="phone" type="tel" required autocomplete="tel"></label></div>
+<label>Address<input name="address" required autocomplete="street-address"></label>
+<label>What do you need?<select name="service" required><option value="">Choose one</option><option>Heating</option><option>Cooling</option><option>Air quality</option><option>Plumbing</option><option>Handyman</option><option>Free estimate</option><option>Other</option></select></label>
+<label>Details<textarea name="details" rows="4"></textarea></label>
+<p class="err" role="alert">Add your name, phone, address and the service you need, then send again.</p>
+<button class="btn" type="submit">Send request</button>
+<p class="fine">This opens an email to qualityair@qualityairandheating.com in your mail app.</p>
+</form></div></section><footer class="ft"><div class="wrap ft-in"><strong>Quality Air &amp; Heating</strong><a href="tel:+13012088896">(301) 208-8896</a><a href="mailto:qualityair@qualityairandheating.com">qualityair@qualityairandheating.com</a><span>Concept design by Monis, Vertex</span></div></footer><nav class="mbar" aria-label="Quick contact"><a href="tel:+13012088896">Call now</a><a href="#quote">Get a quote</a></nav>
+<script>
+(function(){
+var d=document.documentElement,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+d.classList.add(rm?'rm':'mo');
+document.querySelectorAll('form.qf').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();
+if(!f.checkValidity()){f.classList.add('bad');f.reportValidity();return}f.classList.remove('bad');
+var g=function(n){return (f.elements[n]&&f.elements[n].value)||''};
+var b='Name: '+g('name')+'\nPhone: '+g('phone')+'\nAddress: '+g('address')+'\nService: '+g('service')+'\n\n'+g('details');
+location.href='mailto:qualityair@qualityairandheating.com?subject='+encodeURIComponent('Quote request: '+g('service'))+'&body='+encodeURIComponent(b)})});
+window.__VX&&window.__VX(rm);
+})();
+</script>
+</body>
+</html>
