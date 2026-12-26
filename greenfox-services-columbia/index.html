@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Greenfox Cooling, Heating &amp; Plumbing | Columbia, MD</title>
+<meta name="description" content="Concept design for Greenfox Cooling, Heating &amp; Plumbing. Not the company's official website.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Spectral:wght@400;600&display=swap" rel="stylesheet">
+<style>
+html,body{background:var(--bg)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{color:var(--ink);font:400 17px/1.6 var(--fb);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+a{color:inherit;text-underline-offset:.2em}ul{list-style:none}img,svg,video{display:block;max-width:100%}
+::selection{background:var(--sel);color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.notice{background:#111;color:#fff;font:400 13px/1.45 var(--fb);text-align:center;padding:9px 16px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+p{max-width:66ch}
+.tag{display:inline-block;margin-left:8px;padding:1px 9px;border:1px dashed currentColor;border-radius:99px;font:500 12px/1.6 var(--fb);letter-spacing:0;text-transform:none;opacity:.85;white-space:nowrap;vertical-align:middle}
+.qf{display:grid;gap:14px}
+.qf label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.qf input,.qf select,.qf textarea{width:100%;font:400 16px/1.4 var(--fb);padding:12px 14px;border:1.5px solid var(--fline);border-radius:var(--fr);background:var(--fbg);color:var(--fink)}
+.qf input:focus,.qf select:focus,.qf textarea:focus{outline:3px solid var(--focus);outline-offset:1px}
+.qf .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.qf .err{display:none;font-size:14px;font-weight:600;color:var(--errc)}
+.qf.bad .err{display:block}
+.fine{font-size:14px;opacity:.85}
+.mbar{display:none}
+@keyframes rise{from{opacity:0;transform:translateY(24px);filter:blur(8px)}}
+html.mo .in{animation:rise .8s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--i)*.12s + .1s)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:560px){header a.btn,header a.pill{display:none}}
+@media (max-width:760px){
+ .qf .row2{grid-template-columns:1fr}
+ .mbar{display:grid;grid-template-columns:1fr 1fr;position:sticky;bottom:0;z-index:40;background:#fff;border-top:1px solid rgba(0,0,0,.12);padding-bottom:env(safe-area-inset-bottom)}
+ .mbar a{display:flex;align-items:center;justify-content:center;min-height:56px;font-weight:700;text-decoration:none;color:#14191C}
+ .mbar a:first-child{background:var(--cta);color:var(--ctai)}
+}
+
+.top{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px 0}
+.mark{font:var(--mw,700) 21px/1.1 var(--fd);text-decoration:none;letter-spacing:var(--mls,0)}
+.top nav{display:flex;gap:24px;align-items:center;font-size:15px;font-weight:600}
+.top nav a:not(.btn){text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 24px;border-radius:var(--r,6px);background:var(--acc);color:var(--acci);font:700 16px/1.2 var(--fb);text-decoration:none;border:0;cursor:pointer;transition:transform .15s cubic-bezier(.16,1,.3,1),filter .2s}
+.btn:hover{filter:brightness(1.06)}.btn:active{transform:scale(.97)}
+.btn.alt{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+h2{font:var(--hw,700) clamp(34px,4.4vw,58px)/1.02 var(--fd);letter-spacing:var(--hls,-.01em);margin-bottom:14px;text-wrap:balance}
+.sec{padding:96px 0}
+.lede{font-size:clamp(18px,1.5vw,20px)}
+.mu{color:var(--mu)}
+.svc-rows{margin-top:28px;border-top:2px solid var(--line)}
+.svc-rows li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.svc-rows h3{font:var(--hw,700) 24px/1.15 var(--fd)}
+.svc-cols{margin-top:30px;columns:2 320px;column-gap:56px}
+.svc-cols li{break-inside:avoid;padding:16px 0 18px;border-top:1px solid var(--line)}
+.svc-cols h3{font:var(--hw,700) 22px/1.2 var(--fd);margin-bottom:4px}
+.svc-dl{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:34px 44px}
+.svc-dl>div{border-top:2px solid var(--acc);padding-top:14px}
+.svc-dl h3{font:var(--hw,700) 22px/1.2 var(--fd);margin-bottom:6px}
+.towns{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:22px}
+.towns li{padding:6px 14px;border:1.5px solid var(--line);border-radius:99px;font-size:15px;font-weight:600}
+.split{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:start}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:28px}
+.gal figure{aspect-ratio:4/3;overflow:hidden;border-radius:var(--r,6px);background:var(--panel)}
+.gal figcaption{font-size:14px}
+.qt .big{font:var(--hw,700) clamp(30px,3.6vw,46px)/1.05 var(--fd);display:block;margin-top:18px;text-decoration:none}
+.qt address{font-style:normal;margin-top:14px}
+.ft{padding:30px 0 44px;font-size:15px;border-top:1px solid var(--line)}
+.ft-in{display:flex;flex-wrap:wrap;gap:10px 28px}.ft a{text-decoration:none}
+@media (max-width:860px){.split,.svc-rows li{grid-template-columns:1fr}.svc-rows li{gap:4px}.top nav a:not(.btn){display:none}.sec{padding:72px 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+:root{--bg:#F1F6EF;--ink:#17301C;--mu:#4A604C;--acc:#2F7D3B;--acci:#fff;--panel:#E2ECDF;--line:#CADBC6;--sel:#2F7D3B55;--focus:#2F7D3B;
+--fd:'Plus Jakarta Sans',Arial,sans-serif;--fb:'Spectral',Georgia,serif;--hw:800;--mw:800;--hls:-.03em;--fline:#CADBC6;--fbg:#fff;--fink:#1a1a1a;--fr:6px;--errc:#2F7D3B;--cta:#2F7D3B;--ctai:#fff;--r:6px}.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:40px 0 96px}
+.hero h1{font:var(--hw) clamp(46px,6.6vw,92px)/.97 var(--fd);letter-spacing:var(--hls);text-wrap:balance}
+.hero p{margin-top:22px;color:var(--mu);font-size:clamp(18px,1.6vw,21px);max-width:34rem}
+.sig svg{width:100%;height:auto;max-height:440px;display:block}
+.ic path,.ic line{stroke-dasharray:400;stroke-dashoffset:0}
+html.mo .ic path,html.mo .ic line{stroke-dashoffset:400;animation:dr 1.4s cubic-bezier(.65,0,.35,1) both;animation-delay:calc(var(--n)*.35s + .3s)}
+@keyframes dr{to{stroke-dashoffset:0}}
+.ic text{font:700 16px var(--fd);fill:#17301C}
+.dk{background:#17301C;color:#F1F6EF;--line:#2E4A33;--mu:#BFD0C0}@media (max-width:860px){.hero{grid-template-columns:1fr!important}.sig{max-width:320px}}</style>
+</head>
+<body>
+<div class="notice">Concept design prepared for Greenfox Cooling, Heating &amp; Plumbing by Monis, Vertex. This is not the company's official website.</div>
+<main id="top" class="wrap"><header class="top"><a class="mark" href="#top">Greenfox</a><nav><a href="#services">Services</a><a href="#area">Area</a><a class="btn" href="tel:+14109928200">(410) 992-8200</a></nav></header>
+<section class="hero"><div><h1 class="in" style="--i:1">Cooling, heating and plumbing, from one Columbia team.</h1><p class="in" style="--i:2">Air conditioning, furnaces, heat pumps, ductless, zoning, water heaters and plumbing for Howard and Montgomery Counties, residential and commercial.</p><div style="--i:3" class="in acts"><a class="btn" href="tel:+14109928200">Call (410) 992-8200</a><a class="btn alt" href="#quote">Request a quote</a></div></div><div class="sig"><svg class="ic" viewBox="0 0 340 220" role="img" aria-label="Cooling, heating and plumbing symbols">
+<g stroke="#3C7FC0" stroke-width="5" stroke-linecap="round" fill="none"><line style="--n:0" x1="60" y1="40" x2="60" y2="140"/><line style="--n:0" x1="17" y1="65" x2="103" y2="115"/><line style="--n:0" x1="17" y1="115" x2="103" y2="65"/></g>
+<path style="--n:1" d="M170 140 C135 120 150 85 170 40 C190 85 205 120 170 140 Z" stroke="#E07A2E" stroke-width="5" fill="none"/>
+<path style="--n:2" d="M280 140 C250 140 250 105 280 50 C310 105 310 140 280 140 Z" stroke="#2F7D3B" stroke-width="5" fill="none"/>
+<text x="60" y="190" text-anchor="middle">Cooling</text><text x="170" y="190" text-anchor="middle">Heating</text><text x="280" y="190" text-anchor="middle">Plumbing</text></svg></div></section></main>
+
+<section class="sec dk" id="services"><div class="wrap"><h2>Everything that keeps a house running</h2><ul class="svc-cols"><li><h3>Air conditioning and ductless</h3><p>Repair and new systems.</p></li><li><h3>Furnaces and heat pumps</h3><p>Repair and replacement.</p></li><li><h3>Plumbing and water heaters</h3><p>Repairs and replacements.</p></li><li><h3>Air ducts and zone controls</h3><p>Better airflow, room by room.</p></li><li><h3>Indoor air quality</h3><p>Cleaner air at home.</p></li><li><h3>Commercial</h3><p>Cooling, heating, refrigeration and maintenance.</p></li></ul></div></section>
+
+<section class="sec" id="area"><div class="wrap split"><div><h2>Howard and Montgomery</h2><p class="lede mu">Columbia, Ellicott City, Laurel, Bethesda, Rockville and more.</p></div><ul class="towns"><li>Columbia</li><li>Ellicott City</li><li>Laurel</li><li>Bethesda</li><li>Rockville</li></ul><p style="margin-top:14px">Full list of towns<span class="tag">confirm with owner</span></p></div></section>
+<section class="sec qt" id="quote"><div class="wrap split"><div><h2>Request a quote</h2><p class="lede">Call, or send the details and we&#x27;ll get back to you.</p>
+<a class="big" href="tel:+14109928200">(410) 992-8200</a><p style="margin-top:10px"><a href="mailto:info@greenfoxservices.com">info@greenfoxservices.com</a></p></div><form class="qf" id="quote-form" novalidate>
+<div class="row2"><label>Your name<input name="name" required autocomplete="name"></label>
+<label>Phone<input name="phone" type="tel" required autocomplete="tel"></label></div>
+<label>Address<input name="address" required autocomplete="street-address"></label>
+<label>What do you need?<select name="service" required><option value="">Choose one</option><option>AC</option><option>Heating</option><option>Plumbing</option><option>Water heater</option><option>Air quality</option><option>Commercial</option><option>Other</option></select></label>
+<label>Details<textarea name="details" rows="4"></textarea></label>
+<p class="err" role="alert">Add your name, phone, address and the service you need, then send again.</p>
+<button class="btn" type="submit">Send request</button>
+<p class="fine">This opens an email to info@greenfoxservices.com in your mail app.</p>
+</form></div></section><footer class="ft"><div class="wrap ft-in"><strong>Greenfox Cooling, Heating &amp; Plumbing</strong><a href="tel:+14109928200">(410) 992-8200</a><a href="mailto:info@greenfoxservices.com">info@greenfoxservices.com</a><span>Concept design by Monis, Vertex</span></div></footer><nav class="mbar" aria-label="Quick contact"><a href="tel:+14109928200">Call now</a><a href="#quote">Get a quote</a></nav>
+<script>
+(function(){
+var d=document.documentElement,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+d.classList.add(rm?'rm':'mo');
+document.querySelectorAll('form.qf').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();
+if(!f.checkValidity()){f.classList.add('bad');f.reportValidity();return}f.classList.remove('bad');
+var g=function(n){return (f.elements[n]&&f.elements[n].value)||''};
+var b='Name: '+g('name')+'\nPhone: '+g('phone')+'\nAddress: '+g('address')+'\nService: '+g('service')+'\n\n'+g('details');
+location.href='mailto:info@greenfoxservices.com?subject='+encodeURIComponent('Quote request: '+g('service'))+'&body='+encodeURIComponent(b)})});
+window.__VX&&window.__VX(rm);
+})();
+</script>
+</body>
+</html>
